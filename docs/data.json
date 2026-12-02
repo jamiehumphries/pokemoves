@@ -13,6 +13,7 @@
       ],
       "chargedMoveIds": [
         "WEATHER_BALL_ICE",
+        "CHILLING_WATER",
         "ENERGY_BALL",
         "ICY_WIND",
         "OUTRAGE",
@@ -51,6 +52,7 @@
       ],
       "chargedMoveIds": [
         "WEATHER_BALL_ICE",
+        "CHILLING_WATER",
         "ENERGY_BALL",
         "ICY_WIND",
         "OUTRAGE",
@@ -301,8 +303,8 @@
       ],
       "chargedMoveIds": [
         "BRUTAL_SWING",
-        "ANCIENT_POWER",
         "ROCK_SLIDE",
+        "ANCIENT_POWER",
         "EARTH_POWER",
         "IRON_HEAD",
         "RETURN",
@@ -341,8 +343,8 @@
       ],
       "chargedMoveIds": [
         "BRUTAL_SWING",
-        "ANCIENT_POWER",
         "ROCK_SLIDE",
+        "ANCIENT_POWER",
         "EARTH_POWER",
         "IRON_HEAD",
         "RETURN",
@@ -1181,8 +1183,8 @@
         "SNARL"
       ],
       "chargedMoveIds": [
-        "CRUNCH",
         "ROCK_SLIDE",
+        "CRUNCH",
         "WILD_CHARGE",
         "FLAMETHROWER"
       ],
@@ -2056,6 +2058,7 @@
       "chargedMoveIds": [
         "CROSS_POISON",
         "ROCK_BLAST",
+        "ROCK_SLIDE",
         "LIQUIDATION",
         "WATER_PULSE",
         "RETURN"
@@ -2232,9 +2235,9 @@
         "POWDER_SNOW"
       ],
       "chargedMoveIds": [
+        "TRIPLE_AXEL",
         "ANCIENT_POWER",
         "ICY_WIND",
-        "TRIPLE_AXEL",
         "ICE_BEAM",
         "HURRICANE",
         "RETURN",
@@ -2416,6 +2419,7 @@
       "chargedMoveIds": [
         "BODY_SLAM",
         "AVALANCHE",
+        "CHILLING_WATER",
         "CRUNCH",
         "ICY_WIND",
         "MIRROR_COAT",
@@ -2452,9 +2456,9 @@
         "TACKLE"
       ],
       "chargedMoveIds": [
+        "ROCK_SLIDE",
         "CRUNCH",
         "ICY_WIND",
-        "ROCK_SLIDE",
         "BLIZZARD"
       ],
       "cmp": {
@@ -3067,6 +3071,7 @@
         "POWDER_SNOW"
       ],
       "chargedMoveIds": [
+        "BRICK_BREAK",
         "ICE_PUNCH",
         "LIQUIDATION",
         "SURF",
@@ -3213,8 +3218,8 @@
         "CONFUSION"
       ],
       "chargedMoveIds": [
-        "DARK_PULSE",
         "ROCK_SLIDE",
+        "DARK_PULSE",
         "PSYCHIC"
       ],
       "cmp": {
@@ -3914,10 +3919,13 @@
       ],
       "fastMoveIds": [
         "BITE",
-        "SPARK"
+        "SPARK",
+        "VOLT_SWITCH"
       ],
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
         "CRUNCH",
+        "DIG",
         "THUNDER"
       ],
       "cmp": {
@@ -4188,10 +4196,10 @@
         "STEEL_WING"
       ],
       "chargedMoveIds": [
+        "ROCK_SLIDE",
         "CLOSE_COMBAT",
         "FLY",
         "HEAT_WAVE",
-        "ROCK_SLIDE",
         "BRAVE_BIRD"
       ],
       "cmp": {
@@ -5091,11 +5099,13 @@
         "rock"
       ],
       "fastMoveIds": [
+        "LOW_KICK",
         "ROCK_THROW",
         "WATER_GUN"
       ],
       "chargedMoveIds": [
         "BODY_SLAM",
+        "ROCK_SLIDE",
         "ANCIENT_POWER",
         "LIQUIDATION",
         "SURF",
@@ -6675,6 +6685,7 @@
       "chargedMoveIds": [
         "SWIFT",
         "METEOR_MASH",
+        "MYSTICAL_FIRE",
         "MOONBLAST",
         "DAZZLING_GLEAM",
         "DRAINING_KISS",
@@ -6715,6 +6726,7 @@
       "chargedMoveIds": [
         "SWIFT",
         "METEOR_MASH",
+        "MYSTICAL_FIRE",
         "MOONBLAST",
         "DAZZLING_GLEAM",
         "DRAINING_KISS",
@@ -7863,8 +7875,8 @@
       ],
       "chargedMoveIds": [
         "ROCK_BLAST",
-        "X_SCISSOR",
         "ROCK_SLIDE",
+        "X_SCISSOR",
         "ROCK_WRECKER",
         "RETURN"
       ],
@@ -8692,10 +8704,10 @@
       ],
       "chargedMoveIds": [
         "ICE_PUNCH",
+        "TRIPLE_AXEL",
         "AERIAL_ACE",
         "FLY",
         "ICY_WIND",
-        "TRIPLE_AXEL",
         "RETURN"
       ],
       "cmp": {
@@ -9262,8 +9274,8 @@
         "SCRATCH"
       ],
       "chargedMoveIds": [
-        "MUD_BOMB",
         "DIG",
+        "MUD_BOMB",
         "ROCK_TOMB",
         "RETURN"
       ],
@@ -9298,8 +9310,8 @@
         "SAND_ATTACK"
       ],
       "chargedMoveIds": [
-        "MUD_BOMB",
         "DIG",
+        "MUD_BOMB",
         "ROCK_TOMB",
         "RETURN"
       ],
@@ -9910,6 +9922,7 @@
       "chargedMoveIds": [
         "SWIFT",
         "FLY",
+        "HEAT_WAVE",
         "DRAGON_PULSE",
         "OUTRAGE"
       ],
@@ -10428,8 +10441,8 @@
         "SAND_ATTACK"
       ],
       "chargedMoveIds": [
-        "MUD_BOMB",
         "IRON_HEAD",
+        "MUD_BOMB",
         "EARTHQUAKE",
         "RETURN"
       ],
@@ -10771,11 +10784,14 @@
       ],
       "fastMoveIds": [
         "ACID",
-        "SPARK"
+        "SPARK",
+        "VOLT_SWITCH"
       ],
       "chargedMoveIds": [
+        "AQUA_TAIL",
         "DISCHARGE",
         "CRUNCH",
+        "LUNGE",
         "THUNDERBOLT"
       ],
       "cmp": {
@@ -10808,9 +10824,11 @@
         "VOLT_SWITCH"
       ],
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
         "ACID_SPRAY",
         "CRUNCH",
         "LIQUIDATION",
+        "LUNGE",
         "DRAGON_CLAW",
         "THUNDERBOLT"
       ],
@@ -11004,11 +11022,14 @@
         "electric"
       ],
       "fastMoveIds": [
+        "KARATE_CHOP",
         "LOW_KICK",
         "THUNDER_SHOCK"
       ],
       "chargedMoveIds": [
+        "CROSS_CHOP",
         "THUNDER_PUNCH",
+        "WILD_CHARGE",
         "THUNDERBOLT",
         "THUNDER",
         "RETURN"
@@ -11250,8 +11271,8 @@
         "LOW_KICK"
       ],
       "chargedMoveIds": [
-        "HEAT_WAVE",
         "ROCK_SLIDE",
+        "HEAT_WAVE",
         "BLAST_BURN",
         "FLAME_CHARGE",
         "RETURN",
@@ -12371,7 +12392,8 @@
       ],
       "fastMoveIds": [
         "CHARGE_BEAM",
-        "TACKLE"
+        "TACKLE",
+        "THUNDER_SHOCK"
       ],
       "chargedMoveIds": [
         "DISCHARGE",
@@ -12444,6 +12466,7 @@
         "WING_ATTACK"
       ],
       "chargedMoveIds": [
+        "TRIPLE_AXEL",
         "UPPER_HAND",
         "AERIAL_ACE",
         "BRAVE_BIRD"
@@ -13145,9 +13168,9 @@
         "POWDER_SNOW"
       ],
       "chargedMoveIds": [
+        "TRIPLE_AXEL",
         "AVALANCHE",
         "CRUNCH",
-        "TRIPLE_AXEL",
         "SHADOW_BALL",
         "RETURN"
       ],
@@ -13285,8 +13308,8 @@
       "chargedMoveIds": [
         "SWIFT",
         "BRICK_BREAK",
-        "TRAILBLAZE",
         "DIG",
+        "TRAILBLAZE",
         "HYPER_BEAM"
       ],
       "cmp": {
@@ -13358,8 +13381,8 @@
       "chargedMoveIds": [
         "LEAF_BLADE",
         "SACRED_SWORD",
-        "CLOSE_COMBAT",
         "SYNCHRONOISE",
+        "CLOSE_COMBAT",
         "PSYCHIC",
         "RETURN"
       ],
@@ -13397,8 +13420,8 @@
       "chargedMoveIds": [
         "LEAF_BLADE",
         "SACRED_SWORD",
-        "CLOSE_COMBAT",
         "SYNCHRONOISE",
+        "CLOSE_COMBAT",
         "PSYCHIC",
         "RETURN"
       ],
@@ -13583,9 +13606,9 @@
         "MAGICAL_LEAF"
       ],
       "chargedMoveIds": [
+        "SYNCHRONOISE",
         "TRIPLE_AXEL",
         "SHADOW_BALL",
-        "SYNCHRONOISE",
         "DAZZLING_GLEAM",
         "PSYCHIC",
         "RETURN"
@@ -13622,9 +13645,9 @@
         "MAGICAL_LEAF"
       ],
       "chargedMoveIds": [
+        "SYNCHRONOISE",
         "TRIPLE_AXEL",
         "SHADOW_BALL",
-        "SYNCHRONOISE",
         "DAZZLING_GLEAM",
         "PSYCHIC",
         "RETURN"
@@ -13660,6 +13683,7 @@
       "chargedMoveIds": [
         "ROCK_BLAST",
         "ANCIENT_POWER",
+        "DYNAMIC_PUNCH",
         "ROCK_TOMB"
       ],
       "cmp": {
@@ -14162,8 +14186,8 @@
         "SMACK_DOWN"
       ],
       "chargedMoveIds": [
-        "SUPER_POWER",
         "ROCK_SLIDE",
+        "SUPER_POWER",
         "HEAVY_SLAM",
         "METEOR_BEAM",
         "RETURN",
@@ -14690,8 +14714,8 @@
       "chargedMoveIds": [
         "LEAF_BLADE",
         "BRICK_BREAK",
-        "SEED_BOMB",
-        "ROCK_SLIDE"
+        "ROCK_SLIDE",
+        "SEED_BOMB"
       ],
       "cmp": {
         "little": {
@@ -14792,9 +14816,9 @@
       ],
       "chargedMoveIds": [
         "CROSS_CHOP",
+        "SYNCHRONOISE",
         "LIQUIDATION",
         "BUBBLE_BEAM",
-        "SYNCHRONOISE",
         "ICE_BEAM",
         "PSYCHIC",
         "RETURN",
@@ -14868,7 +14892,9 @@
         "VOLT_SWITCH"
       ],
       "chargedMoveIds": [
+        "BRICK_BREAK",
         "ROCK_BLAST",
+        "ROCK_SLIDE",
         "WILD_CHARGE",
         "STONE_EDGE",
         "RETURN"
@@ -15607,6 +15633,8 @@
       ],
       "chargedMoveIds": [
         "ROCK_BLAST",
+        "ROCK_SLIDE",
+        "EARTH_POWER",
         "STONE_EDGE",
         "THUNDERBOLT",
         "RETURN"
@@ -16131,8 +16159,8 @@
         "EMBER"
       ],
       "chargedMoveIds": [
-        "CRUNCH",
         "ROCK_SLIDE",
+        "CRUNCH",
         "FLAMETHROWER"
       ],
       "cmp": {
@@ -16518,6 +16546,7 @@
       "chargedMoveIds": [
         "SUPER_POWER",
         "UPPER_HAND",
+        "CHILLING_WATER",
         "CLOSE_COMBAT",
         "DYNAMIC_PUNCH",
         "HEAVY_SLAM",
@@ -17168,8 +17197,8 @@
         "ROCK_SMASH"
       ],
       "chargedMoveIds": [
-        "CLOSE_COMBAT",
         "TRIPLE_AXEL",
+        "CLOSE_COMBAT",
         "GYRO_BALL",
         "STONE_EDGE",
         "RETURN"
@@ -19264,8 +19293,8 @@
         "MAGICAL_LEAF"
       ],
       "chargedMoveIds": [
-        "DISARMING_VOICE",
         "TRIPLE_AXEL",
+        "DISARMING_VOICE",
         "SHADOW_SNEAK",
         "DRAINING_KISS",
         "PSYCHIC",
@@ -19369,8 +19398,8 @@
         "QUICK_ATTACK"
       ],
       "chargedMoveIds": [
-        "X_SCISSOR",
         "ROCK_SLIDE",
+        "X_SCISSOR",
         "TRAILBLAZE",
         "STONE_EDGE"
       ],
@@ -20544,8 +20573,8 @@
       ],
       "chargedMoveIds": [
         "BODY_SLAM",
-        "TRAILBLAZE",
-        "DIG"
+        "DIG",
+        "TRAILBLAZE"
       ],
       "cmp": {
         "little": {
@@ -20968,6 +20997,7 @@
         "TACKLE"
       ],
       "chargedMoveIds": [
+        "SWIFT",
         "CRUNCH",
         "FLAME_CHARGE",
         "FLAMETHROWER"
@@ -21827,9 +21857,9 @@
       ],
       "chargedMoveIds": [
         "CROSS_CHOP",
+        "ROCK_SLIDE",
         "CLOSE_COMBAT",
         "DYNAMIC_PUNCH",
-        "ROCK_SLIDE",
         "HEAVY_SLAM",
         "SUBMISSION",
         "STONE_EDGE",
@@ -22862,9 +22892,9 @@
       "chargedMoveIds": [
         "FIRE_PUNCH",
         "ICE_PUNCH",
+        "ROCK_SLIDE",
         "THUNDER_PUNCH",
-        "CLOSE_COMBAT",
-        "ROCK_SLIDE"
+        "CLOSE_COMBAT"
       ],
       "cmp": {
         "little": {
@@ -22897,8 +22927,8 @@
       ],
       "chargedMoveIds": [
         "SLUDGE",
-        "MUD_BOMB",
         "SURF",
+        "MUD_BOMB",
         "RETURN"
       ],
       "cmp": {
@@ -23251,9 +23281,9 @@
       ],
       "chargedMoveIds": [
         "DOUBLE_IRON_BASH",
+        "ROCK_SLIDE",
         "SUPER_POWER",
         "DYNAMIC_PUNCH",
-        "ROCK_SLIDE",
         "THUNDERBOLT",
         "FLASH_CANNON",
         "HYPER_BEAM"
@@ -23563,8 +23593,8 @@
       ],
       "chargedMoveIds": [
         "NIGHT_SLASH",
-        "TRAILBLAZE",
         "DIG",
+        "TRAILBLAZE",
         "GYRO_BALL"
       ],
       "cmp": {
@@ -23780,10 +23810,10 @@
       "chargedMoveIds": [
         "LOW_SWEEP",
         "PSYSHOCK",
+        "ROCK_SLIDE",
         "ANCIENT_POWER",
         "DARK_PULSE",
         "ENERGY_BALL",
-        "ROCK_SLIDE",
         "SURF",
         "WILD_CHARGE",
         "DRAGON_CLAW",
@@ -23873,9 +23903,9 @@
         "IRON_TAIL"
       ],
       "chargedMoveIds": [
+        "ROCK_SLIDE",
         "DYNAMIC_PUNCH",
         "PSYSTRIKE",
-        "ROCK_SLIDE",
         "EARTHQUAKE",
         "FUTURE_SIGHT"
       ],
@@ -24866,8 +24896,8 @@
       ],
       "chargedMoveIds": [
         "ICE_PUNCH",
-        "ICY_WIND",
         "TRIPLE_AXEL",
+        "ICY_WIND",
         "PSYCHIC",
         "PSYBEAM"
       ],
@@ -26352,8 +26382,8 @@
       ],
       "chargedMoveIds": [
         "BODY_SLAM",
-        "TRAILBLAZE",
-        "DIG"
+        "DIG",
+        "TRAILBLAZE"
       ],
       "cmp": {
         "little": {
@@ -26386,8 +26416,8 @@
       ],
       "chargedMoveIds": [
         "BODY_SLAM",
-        "TRAILBLAZE",
-        "DIG"
+        "DIG",
+        "TRAILBLAZE"
       ],
       "cmp": {
         "little": {
@@ -26492,8 +26522,9 @@
       ],
       "chargedMoveIds": [
         "ROCK_BLAST",
-        "ANCIENT_POWER",
         "ROCK_SLIDE",
+        "ANCIENT_POWER",
+        "SCALD",
         "RETURN",
         "HYDRO_PUMP"
       ],
@@ -27055,6 +27086,7 @@
         "SAND_ATTACK"
       ],
       "chargedMoveIds": [
+        "CHILLING_WATER",
         "SAND_TOMB",
         "EARTH_POWER",
         "SCORCHING_SANDS",
@@ -27162,8 +27194,8 @@
       ],
       "chargedMoveIds": [
         "NIGHT_SLASH",
-        "CLOSE_COMBAT",
         "ROCK_SLIDE",
+        "CLOSE_COMBAT",
         "IRON_HEAD",
         "RETURN"
       ],
@@ -28772,8 +28804,8 @@
       ],
       "chargedMoveIds": [
         "BODY_SLAM",
-        "MUD_BOMB",
         "BUBBLE_BEAM",
+        "MUD_BOMB",
         "RETURN"
       ],
       "cmp": {
@@ -28805,8 +28837,8 @@
         "MUD_SHOT"
       ],
       "chargedMoveIds": [
-        "MUD_BOMB",
         "BUBBLE_BEAM",
+        "MUD_BOMB",
         "SCALD",
         "WATER_PULSE",
         "RETURN"
@@ -29618,6 +29650,7 @@
         "TAKE_DOWN"
       ],
       "chargedMoveIds": [
+        "SWIFT",
         "DARK_PULSE",
         "FLAME_CHARGE",
         "OVERHEAT",
@@ -29648,7 +29681,8 @@
         "water"
       ],
       "fastMoveIds": [
-        "COUNTER"
+        "COUNTER",
+        "SOAK"
       ],
       "chargedMoveIds": [
         "MIRROR_COAT"
@@ -30001,8 +30035,8 @@
         "CONFUSION"
       ],
       "chargedMoveIds": [
-        "LUNGE",
         "DIG",
+        "LUNGE",
         "BUG_BUZZ",
         "PSYBEAM"
       ],
@@ -30621,6 +30655,7 @@
         "ROCK_SMASH"
       ],
       "chargedMoveIds": [
+        "ICE_BEAM",
         "THUNDER",
         "EARTHQUAKE",
         "RETURN",
@@ -30764,6 +30799,7 @@
       ],
       "chargedMoveIds": [
         "STONE_EDGE",
+        "METEOR_BEAM",
         "EARTHQUAKE",
         "RETURN",
         "FOCUS_BLAST",
@@ -30868,8 +30904,8 @@
         "STRUGGLE_BUG"
       ],
       "chargedMoveIds": [
-        "LUNGE",
         "DIG",
+        "LUNGE",
         "BUG_BUZZ"
       ],
       "cmp": {
@@ -32107,8 +32143,8 @@
         "MUD_SLAP"
       ],
       "chargedMoveIds": [
-        "WRAP",
         "DIG",
+        "WRAP",
         "EARTH_POWER",
         "BULLDOZE"
       ],
@@ -32177,8 +32213,8 @@
       ],
       "chargedMoveIds": [
         "ROCK_SLIDE",
-        "SAND_TOMB",
         "DIG",
+        "SAND_TOMB",
         "ROCK_TOMB",
         "RETURN"
       ],
@@ -33887,8 +33923,8 @@
         "MUD_SLAP"
       ],
       "chargedMoveIds": [
-        "WRAP",
         "DIG",
+        "WRAP",
         "EARTH_POWER",
         "BULLDOZE"
       ],
@@ -34962,9 +34998,9 @@
         "TACKLE"
       ],
       "chargedMoveIds": [
+        "DIG",
         "DISARMING_VOICE",
-        "WILD_CHARGE",
-        "DIG"
+        "WILD_CHARGE"
       ],
       "cmp": {
         "little": {
@@ -35702,8 +35738,8 @@
       "chargedMoveIds": [
         "FOUL_PLAY",
         "ICE_PUNCH",
-        "AVALANCHE",
         "TRIPLE_AXEL",
+        "AVALANCHE",
         "RETURN"
       ],
       "cmp": {
@@ -36356,8 +36392,8 @@
         "SUCKER_PUNCH"
       ],
       "chargedMoveIds": [
-        "ICY_WIND",
         "DIG",
+        "ICY_WIND",
         "ROCK_TOMB"
       ],
       "cmp": {
@@ -36662,6 +36698,7 @@
         "WING_ATTACK"
       ],
       "chargedMoveIds": [
+        "BLAZE_KICK",
         "CLOSE_COMBAT",
         "FLY",
         "HEAT_WAVE",
@@ -36700,6 +36737,7 @@
         "WING_ATTACK"
       ],
       "chargedMoveIds": [
+        "BLAZE_KICK",
         "CLOSE_COMBAT",
         "FLY",
         "HEAT_WAVE",
@@ -36813,6 +36851,7 @@
       ],
       "chargedMoveIds": [
         "AQUA_JET",
+        "TRIPLE_AXEL",
         "SURF",
         "POWER_GEM",
         "ICE_BEAM",
@@ -36856,6 +36895,7 @@
       ],
       "chargedMoveIds": [
         "AQUA_JET",
+        "TRIPLE_AXEL",
         "SURF",
         "POWER_GEM",
         "ICE_BEAM",
@@ -37005,8 +37045,8 @@
         "RAZOR_LEAF"
       ],
       "chargedMoveIds": [
-        "ENERGY_BALL",
         "TRIPLE_AXEL",
+        "ENERGY_BALL",
         "GRASS_KNOT",
         "DRAINING_KISS"
       ],
@@ -37038,8 +37078,8 @@
         "ROCK_THROW"
       ],
       "chargedMoveIds": [
-        "STOMP",
         "ROCK_SLIDE",
+        "STOMP",
         "STONE_EDGE"
       ],
       "cmp": {
@@ -37243,6 +37283,7 @@
       ],
       "fastMoveIds": [
         "COUNTER",
+        "LOW_KICK",
         "ROCK_THROW"
       ],
       "chargedMoveIds": [
@@ -37679,8 +37720,8 @@
       ],
       "chargedMoveIds": [
         "BODY_SLAM",
-        "ICY_WIND",
         "ROCK_SLIDE",
+        "ICY_WIND",
         "RETURN"
       ],
       "cmp": {
@@ -37990,8 +38031,8 @@
         "VINE_WHIP"
       ],
       "chargedMoveIds": [
-        "ANCIENT_POWER",
         "ROCK_SLIDE",
+        "ANCIENT_POWER",
         "POWER_WHIP",
         "SLUDGE_BOMB",
         "RETURN",
@@ -38557,8 +38598,8 @@
       ],
       "chargedMoveIds": [
         "SACRED_SWORD",
-        "CLOSE_COMBAT",
         "ROCK_SLIDE",
+        "CLOSE_COMBAT",
         "EARTHQUAKE"
       ],
       "cmp": {
@@ -39678,8 +39719,8 @@
       ],
       "chargedMoveIds": [
         "CRUNCH",
-        "SAND_TOMB",
         "DIG",
+        "SAND_TOMB",
         "SCORCHING_SANDS",
         "RETURN"
       ],
@@ -39886,8 +39927,8 @@
       ],
       "chargedMoveIds": [
         "STOMP",
-        "ENERGY_BALL",
         "TRIPLE_AXEL",
+        "ENERGY_BALL",
         "GRASS_KNOT",
         "DRAINING_KISS",
         "HIGH_JUMP_KICK"
@@ -40312,6 +40353,7 @@
         "TACKLE"
       ],
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
         "STOMP",
         "ANCIENT_POWER",
         "DRAGON_CLAW",
@@ -41803,7 +41845,8 @@
       ],
       "fastMoveIds": [
         "BITE",
-        "WATER_GUN"
+        "WATER_GUN",
+        "WATERFALL"
       ],
       "chargedMoveIds": [
         "AQUA_JET",
@@ -41911,8 +41954,8 @@
       ],
       "chargedMoveIds": [
         "FOUL_PLAY",
-        "AVALANCHE",
         "TRIPLE_AXEL",
+        "AVALANCHE",
         "RETURN",
         "FOCUS_BLAST"
       ],
@@ -42268,9 +42311,9 @@
         "WATER_GUN"
       ],
       "chargedMoveIds": [
+        "DIG",
         "LIQUIDATION",
-        "SURF",
-        "DIG"
+        "SURF"
       ],
       "cmp": {
         "little": {
@@ -42571,8 +42614,8 @@
       ],
       "chargedMoveIds": [
         "BODY_SLAM",
-        "MUD_BOMB",
         "DIG",
+        "MUD_BOMB",
         "RETURN"
       ],
       "cmp": {
@@ -42744,9 +42787,9 @@
         "WATER_GUN"
       ],
       "chargedMoveIds": [
+        "DIG",
         "LIQUIDATION",
-        "SURF",
-        "DIG"
+        "SURF"
       ],
       "cmp": {
         "little": {
@@ -44204,7 +44247,7 @@
       "type": "flying",
       "energy": 45,
       "energyGain": 0,
-      "power": 60,
+      "power": 70,
       "turns": 1
     },
     "BLIZZARD": {
@@ -44292,7 +44335,7 @@
       "type": "dark",
       "energy": 35,
       "energyGain": 0,
-      "power": 55,
+      "power": 60,
       "turns": 1
     },
     "BUBBLE": {
@@ -44375,6 +44418,14 @@
       "power": 60,
       "turns": 1
     },
+    "CHILLING_WATER_PLUS": {
+      "name": "Chilling Water+",
+      "type": "water",
+      "energy": 40,
+      "energyGain": 0,
+      "power": 45,
+      "turns": 1
+    },
     "CLANGING_SCALES": {
       "name": "Clanging Scales",
       "type": "dragon",
@@ -44420,7 +44471,7 @@
       "type": "fighting",
       "energy": 35,
       "energyGain": 0,
-      "power": 55,
+      "power": 60,
       "turns": 1
     },
     "CROSS_POISON": {
@@ -44490,7 +44541,7 @@
     "DIG": {
       "name": "Dig",
       "type": "ground",
-      "energy": 50,
+      "energy": 45,
       "energyGain": 0,
       "power": 70,
       "turns": 1
@@ -45052,7 +45103,7 @@
       "type": "fire",
       "energy": 45,
       "energyGain": 0,
-      "power": 75,
+      "power": 85,
       "turns": 1
     },
     "HEAVY_SLAM": {
@@ -45498,9 +45549,9 @@
     "MUD_BOMB": {
       "name": "Mud Bomb",
       "type": "ground",
-      "energy": 45,
+      "energy": 50,
       "energyGain": 0,
-      "power": 65,
+      "power": 75,
       "turns": 1
     },
     "MUD_SHOT": {
@@ -45842,7 +45893,7 @@
     "PSYSTRIKE": {
       "name": "Psystrike",
       "type": "psychic",
-      "energy": 45,
+      "energy": 50,
       "energyGain": 0,
       "power": 90,
       "turns": 1
@@ -45930,9 +45981,9 @@
     "ROCK_SLIDE": {
       "name": "Rock Slide",
       "type": "rock",
-      "energy": 45,
+      "energy": 40,
       "energyGain": 0,
-      "power": 75,
+      "power": 70,
       "turns": 1
     },
     "ROCK_SMASH": {
@@ -45947,7 +45998,7 @@
       "name": "Rock Throw",
       "type": "rock",
       "energy": 0,
-      "energyGain": 5,
+      "energyGain": 4,
       "power": 8,
       "turns": 2
     },
@@ -46012,7 +46063,7 @@
       "type": "ground",
       "energy": 45,
       "energyGain": 0,
-      "power": 60,
+      "power": 70,
       "turns": 1
     },
     "SCALD": {
@@ -46362,9 +46413,9 @@
     "SYNCHRONOISE": {
       "name": "Synchronoise",
       "type": "psychic",
-      "energy": 50,
+      "energy": 35,
       "energyGain": 0,
-      "power": 80,
+      "power": 65,
       "turns": 1
     },
     "TACKLE": {
@@ -46506,7 +46557,7 @@
     "TRIPLE_AXEL": {
       "name": "Triple Axel",
       "type": "ice",
-      "energy": 45,
+      "energy": 40,
       "energyGain": 0,
       "power": 60,
       "turns": 1
@@ -46668,7 +46719,7 @@
       "type": "electric",
       "energy": 45,
       "energyGain": 0,
-      "power": 60,
+      "power": 70,
       "turns": 1
     },
     "WING_ATTACK": {
@@ -46862,6 +46913,12 @@
         5,
         6
       ],
+      "LUNGE": [
+        6,
+        6,
+        5,
+        6
+      ],
       "MIRROR_COAT": [
         6,
         6,
@@ -46875,9 +46932,9 @@
         6
       ],
       "MUD_BOMB": [
+        7,
         6,
         6,
-        5,
         6
       ],
       "OUTRAGE": [
@@ -46922,6 +46979,12 @@
         6,
         6
       ],
+      "PSYCHIC_FANGS": [
+        5,
+        4,
+        5,
+        4
+      ],
       "PSYSHOCK": [
         5,
         5,
@@ -46935,10 +46998,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "ROCK_TOMB": [
         7,
@@ -47440,9 +47503,9 @@
       ],
       "ROCK_SLIDE": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "SACRED_SWORD": [
         4,
@@ -47584,6 +47647,12 @@
         4,
         3
       ],
+      "CHILLING_WATER": [
+        5,
+        4,
+        5,
+        4
+      ],
       "CRUNCH": [
         5,
         4,
@@ -47604,9 +47673,9 @@
       ],
       "DIG": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "DISARMING_VOICE": [
         5,
@@ -47897,9 +47966,9 @@
         4
       ],
       "ROCK_SLIDE": [
-        5,
         4,
-        5,
+        4,
+        4,
         4
       ],
       "ROCK_TOMB": [
@@ -48138,6 +48207,12 @@
         14,
         13
       ],
+      "CHILLING_WATER": [
+        12,
+        11,
+        11,
+        11
+      ],
       "CLOSE_COMBAT": [
         12,
         11,
@@ -48169,10 +48244,10 @@
         13
       ],
       "DIG": [
-        13,
         12,
-        13,
-        12
+        11,
+        11,
+        11
       ],
       "DISARMING_VOICE": [
         12,
@@ -48445,10 +48520,10 @@
         10
       ],
       "ROCK_SLIDE": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "ROCK_TOMB": [
         13,
@@ -48742,9 +48817,9 @@
       ],
       "MUD_BOMB": [
         5,
+        5,
         4,
-        4,
-        4
+        5
       ],
       "MUDDY_WATER": [
         4,
@@ -48989,10 +49064,10 @@
         15
       ],
       "DIG": [
-        17,
-        17,
-        16,
-        17
+        15,
+        15,
+        15,
+        15
       ],
       "DISCHARGE": [
         14,
@@ -49326,6 +49401,12 @@
         6,
         5
       ],
+      "CHILLING_WATER": [
+        7,
+        6,
+        7,
+        6
+      ],
       "CLOSE_COMBAT": [
         7,
         6,
@@ -49417,10 +49498,10 @@
         10
       ],
       "ROCK_SLIDE": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "SHADOW_BALL": [
         8,
@@ -49733,7 +49814,7 @@
       "ROCK_SLIDE": [
         4,
         3,
-        4,
+        3,
         3
       ],
       "ROCK_TOMB": [
@@ -50026,6 +50107,12 @@
         4,
         5
       ],
+      "MYSTICAL_FIRE": [
+        5,
+        4,
+        4,
+        4
+      ],
       "OUTRAGE": [
         6,
         5,
@@ -50123,10 +50210,10 @@
         3
       ],
       "SYNCHRONOISE": [
-        5,
-        5,
         4,
-        5
+        3,
+        3,
+        3
       ],
       "THUNDER": [
         6,
@@ -50159,9 +50246,9 @@
         5
       ],
       "TRIPLE_AXEL": [
-        5,
         4,
         4,
+        3,
         4
       ],
       "VICE_GRIP": [
@@ -50448,6 +50535,12 @@
         6,
         6
       ],
+      "MYSTICAL_FIRE": [
+        6,
+        6,
+        5,
+        6
+      ],
       "NIGHT_SLASH": [
         5,
         4,
@@ -50509,10 +50602,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "ROCK_TOMB": [
         7,
@@ -50587,10 +50680,10 @@
         4
       ],
       "SYNCHRONOISE": [
-        7,
-        6,
-        6,
-        6
+        5,
+        4,
+        5,
+        4
       ],
       "THUNDER": [
         8,
@@ -50617,10 +50710,10 @@
         6
       ],
       "TRIPLE_AXEL": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "VOLT_TACKLE": [
         5,
@@ -50758,9 +50851,9 @@
       ],
       "DIG": [
         4,
-        4,
         3,
-        4
+        3,
+        3
       ],
       "DISARMING_VOICE": [
         4,
@@ -51022,9 +51115,9 @@
       ],
       "PSYSTRIKE": [
         4,
+        4,
         3,
-        3,
-        3
+        4
       ],
       "RETURN": [
         5,
@@ -51033,7 +51126,7 @@
         5
       ],
       "ROCK_SLIDE": [
-        4,
+        3,
         3,
         3,
         3
@@ -51129,10 +51222,10 @@
         2
       ],
       "SYNCHRONOISE": [
-        4,
-        4,
         3,
-        4
+        2,
+        3,
+        2
       ],
       "THUNDER": [
         5,
@@ -51159,7 +51252,7 @@
         3
       ],
       "TRIPLE_AXEL": [
-        4,
+        3,
         3,
         3,
         3
@@ -51291,6 +51384,12 @@
         9,
         9,
         9
+      ],
+      "CHILLING_WATER": [
+        8,
+        7,
+        8,
+        7
       ],
       "CLOSE_COMBAT": [
         8,
@@ -51503,10 +51602,10 @@
         7
       ],
       "MUD_BOMB": [
+        9,
         8,
-        7,
         8,
-        7
+        9
       ],
       "NIGHT_SLASH": [
         6,
@@ -51563,10 +51662,10 @@
         6
       ],
       "PSYSTRIKE": [
+        9,
         8,
-        7,
         8,
-        7
+        9
       ],
       "RAGE_FIST": [
         7,
@@ -51593,9 +51692,9 @@
         7
       ],
       "ROCK_SLIDE": [
-        8,
         7,
-        8,
+        7,
+        6,
         7
       ],
       "ROCK_TOMB": [
@@ -51683,9 +51782,9 @@
         7
       ],
       "TRIPLE_AXEL": [
-        8,
         7,
-        8,
+        7,
+        6,
         7
       ],
       "UPPER_HAND": [
@@ -51964,9 +52063,9 @@
       ],
       "ROCK_SLIDE": [
         4,
-        4,
-        4,
-        3
+        3,
+        3,
+        4
       ],
       "SACRED_SWORD": [
         3,
@@ -52024,9 +52123,9 @@
       ],
       "TRIPLE_AXEL": [
         4,
-        4,
-        4,
-        3
+        3,
+        3,
+        4
       ],
       "UPPER_HAND": [
         4,
@@ -52228,6 +52327,12 @@
         10,
         10
       ],
+      "HEAT_WAVE": [
+        12,
+        11,
+        11,
+        11
+      ],
       "HURRICANE": [
         15,
         15,
@@ -52331,10 +52436,10 @@
         16
       ],
       "ROCK_SLIDE": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "SAND_TOMB": [
         12,
@@ -52561,10 +52666,10 @@
         5
       ],
       "DIG": [
-        5,
         4,
         4,
-        4
+        4,
+        3
       ],
       "DISCHARGE": [
         4,
@@ -52814,9 +52919,9 @@
       ],
       "ROCK_SLIDE": [
         4,
-        4,
-        4,
-        3
+        3,
+        3,
+        4
       ],
       "ROCK_TOMB": [
         5,
@@ -53031,10 +53136,10 @@
         5
       ],
       "DIG": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "DRAGON_CLAW": [
         6,
@@ -53188,9 +53293,9 @@
       ],
       "ROCK_SLIDE": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "ROCK_TOMB": [
         6,
@@ -53316,9 +53421,9 @@
       ],
       "DIG": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "DRAGON_PULSE": [
         6,
@@ -53895,10 +54000,10 @@
         9
       ],
       "DIG": [
-        9,
         8,
+        7,
         8,
-        9
+        7
       ],
       "DISARMING_VOICE": [
         8,
@@ -54195,9 +54300,9 @@
         7
       ],
       "TRIPLE_AXEL": [
-        8,
         7,
-        8,
+        7,
+        6,
         7
       ],
       "UPPER_HAND": [
@@ -54437,9 +54542,9 @@
         12
       ],
       "ROCK_SLIDE": [
-        8,
         7,
-        8,
+        7,
+        6,
         7
       ],
       "SCORCHING_SANDS": [
@@ -54459,6 +54564,12 @@
         9,
         9,
         9
+      ],
+      "SWIFT": [
+        6,
+        6,
+        6,
+        6
       ],
       "TRAILBLAZE": [
         8,
@@ -54739,9 +54850,9 @@
         4
       ],
       "ROCK_SLIDE": [
-        5,
         4,
-        5,
+        4,
+        4,
         4
       ],
       "SCORCHING_SANDS": [
@@ -54835,6 +54946,12 @@
         3,
         4,
         3
+      ],
+      "CHILLING_WATER": [
+        5,
+        4,
+        5,
+        4
       ],
       "CLOSE_COMBAT": [
         5,
@@ -55145,10 +55262,10 @@
         11
       ],
       "TRIPLE_AXEL": [
-        9,
-        9,
-        9,
-        9
+        8,
+        8,
+        8,
+        8
       ],
       "WATER_PULSE": [
         10,
@@ -55261,10 +55378,10 @@
         11
       ],
       "DIG": [
-        13,
         12,
-        13,
-        12
+        11,
+        11,
+        11
       ],
       "DISCHARGE": [
         10,
@@ -55465,10 +55582,10 @@
         10
       ],
       "ROCK_SLIDE": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "ROCK_TOMB": [
         13,
@@ -55661,6 +55778,12 @@
         3
       ],
       "AQUA_TAIL": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "BLAZE_KICK": [
         3,
         2,
         3,
@@ -56091,7 +56214,7 @@
       "TRIPLE_AXEL": [
         4,
         3,
-        4,
+        3,
         3
       ],
       "WEATHER_BALL_NORMAL": [
@@ -56277,9 +56400,9 @@
         6
       ],
       "MUD_BOMB": [
+        7,
         6,
         6,
-        5,
         6
       ],
       "NATURES_MADNESS": [
@@ -56402,6 +56525,12 @@
         6,
         6
       ],
+      "TRIPLE_AXEL": [
+        5,
+        5,
+        5,
+        5
+      ],
       "WATER_PULSE": [
         7,
         6,
@@ -56463,6 +56592,12 @@
         8,
         8,
         9
+      ],
+      "CHILLING_WATER": [
+        8,
+        7,
+        8,
+        7
       ],
       "CLOSE_COMBAT": [
         8,
@@ -56917,9 +57052,9 @@
         4
       ],
       "TRIPLE_AXEL": [
-        5,
         4,
-        5,
+        4,
+        4,
         4
       ],
       "WATER_PULSE": [
@@ -57117,7 +57252,7 @@
         3
       ],
       "ROCK_SLIDE": [
-        3,
+        2,
         2,
         2,
         2
@@ -57181,6 +57316,12 @@
         3,
         3,
         2
+      ],
+      "SWIFT": [
+        2,
+        2,
+        2,
+        1
       ],
       "THUNDER_PUNCH": [
         2,
@@ -57444,9 +57585,9 @@
       ],
       "ROCK_SLIDE": [
         4,
-        4,
-        4,
-        3
+        3,
+        3,
+        4
       ],
       "ROCK_TOMB": [
         5,
@@ -57811,10 +57952,10 @@
         5
       ],
       "PSYSTRIKE": [
+        8,
         7,
-        6,
         7,
-        6
+        7
       ],
       "RETURN": [
         10,
@@ -57823,10 +57964,10 @@
         10
       ],
       "ROCK_SLIDE": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "ROCK_TOMB": [
         8,
@@ -57988,9 +58129,9 @@
       ],
       "ROCK_SLIDE": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "SCORCHING_SANDS": [
         6,
@@ -58010,11 +58151,29 @@
         5,
         6
       ],
+      "THUNDER": [
+        7,
+        7,
+        6,
+        7
+      ],
+      "THUNDER_PUNCH": [
+        5,
+        4,
+        5,
+        4
+      ],
       "THUNDERBOLT": [
         7,
         6,
         6,
         6
+      ],
+      "WILD_CHARGE": [
+        5,
+        5,
+        5,
+        5
       ]
     },
     "LEAFAGE": {
@@ -58029,6 +58188,12 @@
         7,
         7,
         7
+      ],
+      "CHILLING_WATER": [
+        6,
+        6,
+        5,
+        6
       ],
       "ENERGY_BALL": [
         6,
@@ -58225,10 +58390,10 @@
         15
       ],
       "DIG": [
-        17,
-        17,
-        16,
-        17
+        15,
+        15,
+        15,
+        15
       ],
       "DRAIN_PUNCH": [
         14,
@@ -58532,6 +58697,12 @@
         16,
         16
       ],
+      "ICE_BEAM": [
+        11,
+        11,
+        11,
+        11
+      ],
       "METEOR_BEAM": [
         12,
         12,
@@ -58551,10 +58722,10 @@
         14
       ],
       "ROCK_SLIDE": [
-        9,
-        9,
-        9,
-        9
+        8,
+        8,
+        8,
+        8
       ],
       "SOLAR_BEAM": [
         16,
@@ -58894,6 +59065,12 @@
         7,
         7
       ],
+      "METEOR_BEAM": [
+        8,
+        7,
+        8,
+        7
+      ],
       "NIGHT_SLASH": [
         5,
         4,
@@ -58955,10 +59132,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "ROCK_TOMB": [
         7,
@@ -59020,6 +59197,12 @@
         5,
         5
       ],
+      "SURF": [
+        6,
+        6,
+        5,
+        6
+      ],
       "SWIFT": [
         5,
         4,
@@ -59027,10 +59210,10 @@
         4
       ],
       "SYNCHRONOISE": [
-        7,
-        6,
-        6,
-        6
+        5,
+        4,
+        5,
+        4
       ],
       "THUNDER": [
         8,
@@ -59050,11 +59233,17 @@
         7,
         7
       ],
-      "TRIPLE_AXEL": [
+      "TRAILBLAZE": [
         6,
         6,
         5,
         6
+      ],
+      "TRIPLE_AXEL": [
+        5,
+        5,
+        5,
+        5
       ],
       "WILD_CHARGE": [
         6,
@@ -59299,10 +59488,10 @@
         4
       ],
       "SYNCHRONOISE": [
-        5,
-        5,
-        5,
-        5
+        4,
+        3,
+        4,
+        3
       ],
       "TRAILBLAZE": [
         5,
@@ -59311,9 +59500,9 @@
         4
       ],
       "TRIPLE_AXEL": [
-        5,
         4,
-        5,
+        4,
+        4,
         4
       ],
       "UPPER_HAND": [
@@ -59415,10 +59604,10 @@
         6
       ],
       "DIG": [
-        8,
         7,
+        6,
         7,
-        7
+        6
       ],
       "DRACO_METEOR": [
         10,
@@ -59583,10 +59772,10 @@
         10
       ],
       "MUD_BOMB": [
+        8,
         7,
-        6,
         7,
-        6
+        7
       ],
       "MUDDY_WATER": [
         5,
@@ -59649,10 +59838,10 @@
         10
       ],
       "ROCK_SLIDE": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "ROCK_TOMB": [
         8,
@@ -59837,9 +60026,9 @@
         6
       ],
       "DIG": [
-        7,
         6,
         6,
+        5,
         6
       ],
       "DISCHARGE": [
@@ -60005,10 +60194,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "ROCK_TOMB": [
         7,
@@ -60174,6 +60363,12 @@
         6,
         6
       ],
+      "CHILLING_WATER": [
+        5,
+        5,
+        5,
+        5
+      ],
       "CRABHAMMER": [
         6,
         6,
@@ -60193,10 +60388,10 @@
         5
       ],
       "DIG": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "DISCHARGE": [
         5,
@@ -60337,10 +60532,10 @@
         6
       ],
       "MUD_BOMB": [
+        6,
+        6,
         5,
-        5,
-        5,
-        5
+        6
       ],
       "MUDDY_WATER": [
         4,
@@ -60404,9 +60599,9 @@
       ],
       "ROCK_SLIDE": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "ROCK_TOMB": [
         6,
@@ -60622,9 +60817,9 @@
       ],
       "DIG": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "DISCHARGE": [
         4,
@@ -60742,9 +60937,9 @@
       ],
       "MUD_BOMB": [
         5,
-        4,
         5,
-        4
+        5,
+        5
       ],
       "NIGHT_SHADE": [
         5,
@@ -60813,9 +61008,9 @@
         4
       ],
       "ROCK_SLIDE": [
-        5,
         4,
-        5,
+        4,
+        4,
         4
       ],
       "ROCK_TOMB": [
@@ -61223,10 +61418,10 @@
         5
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "ROCK_TOMB": [
         7,
@@ -61299,6 +61494,12 @@
         6,
         5,
         6
+      ],
+      "TRIPLE_AXEL": [
+        5,
+        5,
+        5,
+        5
       ],
       "TWISTER": [
         5,
@@ -61441,10 +61642,10 @@
         8
       ],
       "DIG": [
-        8,
         7,
+        6,
         7,
-        7
+        6
       ],
       "DISARMING_VOICE": [
         7,
@@ -61639,10 +61840,10 @@
         7
       ],
       "MUD_BOMB": [
+        8,
         7,
-        6,
         7,
-        6
+        7
       ],
       "OVERHEAT": [
         8,
@@ -61699,10 +61900,10 @@
         10
       ],
       "ROCK_SLIDE": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "SACRED_SWORD": [
         5,
@@ -61935,10 +62136,10 @@
         6
       ],
       "DIG": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "DRAIN_PUNCH": [
         5,
@@ -62043,10 +62244,10 @@
         6
       ],
       "MUD_BOMB": [
+        6,
+        6,
         5,
-        5,
-        5,
-        5
+        6
       ],
       "NIGHT_SLASH": [
         4,
@@ -62368,6 +62569,12 @@
         13,
         12
       ],
+      "MYSTICAL_FIRE": [
+        12,
+        11,
+        11,
+        11
+      ],
       "PLAY_ROUGH": [
         15,
         15,
@@ -62405,10 +62612,10 @@
         17
       ],
       "ROCK_SLIDE": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "ROCK_TOMB": [
         13,
@@ -62489,10 +62696,10 @@
         13
       ],
       "TRIPLE_AXEL": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "WATER_PULSE": [
         13,
@@ -62539,6 +62746,12 @@
         9
       ],
       "BODY_SLAM": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "BRICK_BREAK": [
         5,
         5,
         5,
@@ -62707,10 +62920,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "SHADOW_BALL": [
         7,
@@ -62755,10 +62968,10 @@
         7
       ],
       "TRIPLE_AXEL": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "WATER_PULSE": [
         7,
@@ -62836,9 +63049,9 @@
       ],
       "TRIPLE_AXEL": [
         4,
-        4,
-        4,
-        3
+        3,
+        3,
+        4
       ],
       "WILD_CHARGE": [
         4,
@@ -62915,10 +63128,10 @@
         6
       ],
       "DIG": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "DYNAMIC_PUNCH": [
         5,
@@ -63101,10 +63314,10 @@
         4
       ],
       "PSYSTRIKE": [
+        6,
+        6,
         5,
-        5,
-        5,
-        5
+        6
       ],
       "RETURN": [
         8,
@@ -63149,10 +63362,10 @@
         4
       ],
       "SYNCHRONOISE": [
-        6,
-        6,
-        5,
-        6
+        4,
+        4,
+        4,
+        4
       ],
       "THUNDER": [
         7,
@@ -63331,10 +63544,10 @@
         17
       ],
       "ROCK_SLIDE": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "SHADOW_BALL": [
         13,
@@ -63389,6 +63602,12 @@
         15,
         15,
         15
+      ],
+      "TRIPLE_AXEL": [
+        10,
+        10,
+        10,
+        10
       ],
       "WEATHER_BALL_FIRE": [
         9,
@@ -63501,9 +63720,9 @@
         7
       ],
       "DIG": [
-        7,
         6,
         6,
+        5,
         6
       ],
       "DISARMING_VOICE": [
@@ -63735,10 +63954,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "SACRED_SWORD": [
         5,
@@ -63837,10 +64056,10 @@
         6
       ],
       "TRIPLE_AXEL": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "TWISTER": [
         5,
@@ -64211,10 +64430,10 @@
         11
       ],
       "TRIPLE_AXEL": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "WEATHER_BALL_FIRE": [
         9,
@@ -64375,10 +64594,10 @@
         8
       ],
       "DIG": [
-        8,
         7,
+        6,
         7,
-        7
+        6
       ],
       "DISARMING_VOICE": [
         7,
@@ -64566,6 +64785,12 @@
         8,
         8
       ],
+      "METEOR_BEAM": [
+        9,
+        9,
+        8,
+        9
+      ],
       "NATURES_MADNESS": [
         8,
         7,
@@ -64627,10 +64852,10 @@
         5
       ],
       "ROCK_SLIDE": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "ROCK_TOMB": [
         8,
@@ -64753,10 +64978,10 @@
         6
       ],
       "TRIPLE_AXEL": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "UPPER_HAND": [
         6,
@@ -64797,304 +65022,316 @@
     },
     "ROCK_THROW": {
       "AERIAL_ACE": [
-        9,
-        9,
-        9,
-        9
+        12,
+        11,
+        11,
+        11
       ],
       "ANCIENT_POWER": [
-        9,
-        9,
-        9,
-        9
+        12,
+        11,
+        11,
+        11
       ],
       "BLIZZARD": [
-        15,
-        15,
-        15,
-        15
+        19,
+        19,
+        19,
+        18
       ],
       "BODY_SLAM": [
-        8,
-        8,
-        8,
-        8
+        10,
+        10,
+        10,
+        10
       ],
       "BREAKING_SWIPE": [
+        13,
+        12,
+        13,
+        12
+      ],
+      "BRICK_BREAK": [
         10,
         10,
         10,
         10
       ],
       "BRUTAL_SWING": [
-        7,
-        7,
-        7,
-        7
+        9,
+        9,
+        9,
+        8
       ],
       "BULLDOZE": [
-        11,
-        11,
-        11,
-        11
+        14,
+        14,
+        14,
+        13
       ],
       "CRUNCH": [
-        9,
-        9,
-        9,
-        9
+        12,
+        11,
+        11,
+        11
       ],
       "DAZZLING_GLEAM": [
-        11,
-        11,
-        11,
-        11
+        14,
+        14,
+        14,
+        13
       ],
       "DIG": [
-        10,
-        10,
-        10,
-        10
+        12,
+        11,
+        11,
+        11
       ],
       "DRILL_RUN": [
-        8,
-        8,
-        8,
-        8
+        10,
+        10,
+        10,
+        10
       ],
       "EARTH_POWER": [
-        10,
-        10,
-        10,
-        10
+        13,
+        12,
+        13,
+        12
       ],
       "EARTHQUAKE": [
-        13,
-        13,
-        13,
-        13
+        17,
+        16,
+        16,
+        16
       ],
       "FLAME_BURST": [
-        11,
-        11,
-        11,
-        11
+        14,
+        14,
+        14,
+        13
       ],
       "FLAME_CHARGE": [
-        10,
-        10,
-        10,
-        10
+        13,
+        12,
+        13,
+        12
       ],
       "FLASH_CANNON": [
-        13,
-        13,
-        13,
-        13
+        17,
+        16,
+        16,
+        16
       ],
       "FLY": [
-        9,
-        9,
-        9,
-        9
+        12,
+        11,
+        11,
+        11
       ],
       "FOCUS_BLAST": [
-        15,
-        15,
-        15,
-        15
+        19,
+        19,
+        19,
+        18
       ],
       "GYRO_BALL": [
-        10,
-        10,
-        10,
-        10
+        13,
+        12,
+        13,
+        12
       ],
       "HEAT_WAVE": [
-        9,
-        9,
-        9,
-        9
+        12,
+        11,
+        11,
+        11
       ],
       "HEAVY_SLAM": [
+        13,
+        12,
+        13,
+        12
+      ],
+      "HYDRO_PUMP": [
+        19,
+        19,
+        19,
+        18
+      ],
+      "HYPER_BEAM": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "IRON_HEAD": [
+        13,
+        12,
+        13,
+        12
+      ],
+      "LIQUIDATION": [
+        12,
+        11,
+        11,
+        11
+      ],
+      "MAGNET_BOMB": [
         10,
         10,
         10,
         10
       ],
-      "HYDRO_PUMP": [
+      "METEOR_BEAM": [
         15,
         15,
         15,
         15
       ],
-      "HYPER_BEAM": [
-        16,
-        16,
-        16,
-        16
-      ],
-      "IRON_HEAD": [
-        10,
-        10,
-        10,
-        10
-      ],
-      "LIQUIDATION": [
-        9,
-        9,
-        9,
-        9
-      ],
-      "MAGNET_BOMB": [
-        8,
-        8,
-        8,
-        8
-      ],
-      "METEOR_BEAM": [
-        12,
-        12,
-        12,
-        12
-      ],
       "MOONBLAST": [
-        10,
-        10,
-        10,
-        10
+        13,
+        12,
+        13,
+        12
       ],
       "OUTRAGE": [
-        12,
-        12,
-        12,
-        12
+        15,
+        15,
+        15,
+        15
       ],
       "OVERHEAT": [
-        11,
-        11,
-        11,
-        11
-      ],
-      "PAYBACK": [
-        12,
-        12,
-        12,
-        12
-      ],
-      "POWER_GEM": [
-        10,
-        10,
-        10,
-        10
-      ],
-      "PSYCHIC": [
-        11,
-        11,
-        11,
-        11
-      ],
-      "PSYCHIC_FANGS": [
-        7,
-        7,
-        7,
-        7
-      ],
-      "RETURN": [
         14,
         14,
         14,
-        14
-      ],
-      "ROCK_BLAST": [
-        8,
-        8,
-        8,
-        8
-      ],
-      "ROCK_SLIDE": [
-        9,
-        9,
-        9,
-        9
-      ],
-      "ROCK_TOMB": [
-        10,
-        10,
-        10,
-        10
-      ],
-      "SAND_TOMB": [
-        9,
-        9,
-        9,
-        9
-      ],
-      "SLUDGE_WAVE": [
-        13,
-        13,
-        13,
         13
       ],
-      "SOLAR_BEAM": [
-        16,
-        16,
-        16,
-        16
+      "PAYBACK": [
+        15,
+        15,
+        15,
+        15
       ],
-      "STOMP": [
-        8,
-        8,
-        8,
+      "POWER_GEM": [
+        13,
+        12,
+        13,
+        12
+      ],
+      "PSYCHIC": [
+        14,
+        14,
+        14,
+        13
+      ],
+      "PSYCHIC_FANGS": [
+        9,
+        9,
+        9,
         8
       ],
-      "STONE_EDGE": [
-        11,
+      "RETURN": [
+        18,
+        17,
+        18,
+        17
+      ],
+      "ROCK_BLAST": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "ROCK_SLIDE": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "ROCK_TOMB": [
+        13,
+        12,
+        13,
+        12
+      ],
+      "SAND_TOMB": [
+        12,
         11,
         11,
         11
       ],
-      "SURF": [
-        9,
-        9,
-        9,
-        9
+      "SCALD": [
+        13,
+        12,
+        13,
+        12
       ],
-      "THUNDERBOLT": [
-        11,
-        11,
-        11,
-        11
-      ],
-      "TRAILBLAZE": [
-        9,
-        9,
-        9,
-        9
-      ],
-      "WEATHER_BALL_FIRE": [
-        7,
-        7,
-        7,
-        7
-      ],
-      "WEATHER_BALL_ICE": [
-        7,
-        7,
-        7,
-        7
-      ],
-      "WILD_CHARGE": [
-        9,
-        9,
-        9,
-        9
-      ],
-      "ZAP_CANNON": [
-        16,
+      "SLUDGE_WAVE": [
+        17,
         16,
         16,
         16
+      ],
+      "SOLAR_BEAM": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "STOMP": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "STONE_EDGE": [
+        14,
+        14,
+        14,
+        13
+      ],
+      "SURF": [
+        12,
+        11,
+        11,
+        11
+      ],
+      "THUNDERBOLT": [
+        14,
+        14,
+        14,
+        13
+      ],
+      "TRAILBLAZE": [
+        12,
+        11,
+        11,
+        11
+      ],
+      "WEATHER_BALL_FIRE": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "WEATHER_BALL_ICE": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "WILD_CHARGE": [
+        12,
+        11,
+        11,
+        11
+      ],
+      "ZAP_CANNON": [
+        20,
+        20,
+        20,
+        20
       ]
     },
     "ROLLOUT": {
@@ -65134,6 +65371,12 @@
         3,
         3
       ],
+      "BRICK_BREAK": [
+        4,
+        3,
+        3,
+        3
+      ],
       "BUG_BUZZ": [
         5,
         5,
@@ -65154,9 +65397,9 @@
       ],
       "DIG": [
         4,
+        3,
         4,
-        4,
-        4
+        3
       ],
       "DRAGON_PULSE": [
         5,
@@ -65275,7 +65518,7 @@
       "ROCK_SLIDE": [
         4,
         3,
-        4,
+        3,
         3
       ],
       "SCALD": [
@@ -65376,6 +65619,12 @@
         10,
         10
       ],
+      "BLAZE_KICK": [
+        9,
+        9,
+        9,
+        8
+      ],
       "BODY_SLAM": [
         10,
         10,
@@ -65412,6 +65661,12 @@
         14,
         13
       ],
+      "CHILLING_WATER": [
+        12,
+        11,
+        11,
+        11
+      ],
       "CLOSE_COMBAT": [
         12,
         11,
@@ -65431,10 +65686,10 @@
         11
       ],
       "DIG": [
-        13,
         12,
-        13,
-        12
+        11,
+        11,
+        11
       ],
       "DRAGON_CLAW": [
         13,
@@ -65485,10 +65740,10 @@
         12
       ],
       "MUD_BOMB": [
+        13,
         12,
-        11,
-        11,
-        11
+        13,
+        12
       ],
       "NIGHT_SLASH": [
         9,
@@ -65515,10 +65770,10 @@
         17
       ],
       "ROCK_SLIDE": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "ROCK_TOMB": [
         13,
@@ -65697,10 +65952,10 @@
         11
       ],
       "DIG": [
-        13,
         12,
-        13,
-        12
+        11,
+        11,
+        11
       ],
       "DRAGON_CLAW": [
         13,
@@ -65829,10 +66084,10 @@
         10
       ],
       "MUD_BOMB": [
+        13,
         12,
-        11,
-        11,
-        11
+        13,
+        12
       ],
       "MYSTICAL_FIRE": [
         12,
@@ -65895,10 +66150,10 @@
         17
       ],
       "ROCK_SLIDE": [
-        12,
-        11,
-        11,
-        11
+        10,
+        10,
+        10,
+        10
       ],
       "ROCK_TOMB": [
         13,
@@ -66047,9 +66302,9 @@
         7
       ],
       "DIG": [
-        7,
         6,
         6,
+        5,
         6
       ],
       "DRAGON_CLAW": [
@@ -66329,10 +66584,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "ROCK_TOMB": [
         7,
@@ -66570,6 +66825,12 @@
         5,
         5
       ],
+      "DYNAMIC_PUNCH": [
+        6,
+        6,
+        5,
+        6
+      ],
       "EARTHQUAKE": [
         9,
         8,
@@ -66691,10 +66952,10 @@
         5
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "ROCK_TOMB": [
         7,
@@ -66910,9 +67171,9 @@
       ],
       "DIG": [
         4,
+        3,
         4,
-        4,
-        4
+        3
       ],
       "DRAGON_CLAW": [
         4,
@@ -67181,7 +67442,7 @@
       "ROCK_SLIDE": [
         4,
         3,
-        4,
+        3,
         3
       ],
       "SACRED_SWORD": [
@@ -67283,7 +67544,7 @@
       "TRIPLE_AXEL": [
         4,
         3,
-        4,
+        3,
         3
       ],
       "UPPER_HAND": [
@@ -67317,12 +67578,26 @@
         3
       ]
     },
+    "SOAK": {
+      "MIRROR_COAT": [
+        6,
+        6,
+        5,
+        6
+      ]
+    },
     "SPARK": {
       "ACID_SPRAY": [
         7,
         6,
         7,
         6
+      ],
+      "AQUA_TAIL": [
+        5,
+        5,
+        5,
+        5
       ],
       "BRICK_BREAK": [
         6,
@@ -67353,6 +67628,12 @@
         8,
         8,
         8
+      ],
+      "DIG": [
+        7,
+        6,
+        7,
+        6
       ],
       "DISCHARGE": [
         6,
@@ -67438,6 +67719,12 @@
         7,
         6
       ],
+      "LUNGE": [
+        7,
+        6,
+        7,
+        6
+      ],
       "MAGNET_BOMB": [
         6,
         6,
@@ -67499,10 +67786,10 @@
         5
       ],
       "ROCK_SLIDE": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "SIGNAL_BEAM": [
         8,
@@ -67911,10 +68198,10 @@
         14
       ],
       "ROCK_SLIDE": [
-        9,
-        9,
-        9,
-        9
+        8,
+        8,
+        8,
+        8
       ],
       "SACRED_FIRE": [
         13,
@@ -68032,9 +68319,9 @@
         7
       ],
       "DIG": [
-        7,
         6,
         6,
+        5,
         6
       ],
       "DRAINING_KISS": [
@@ -68134,6 +68421,12 @@
         8
       ],
       "ROCK_BLAST": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "ROCK_SLIDE": [
         5,
         5,
         5,
@@ -68310,10 +68603,10 @@
         8
       ],
       "DIG": [
-        8,
         7,
+        6,
         7,
-        7
+        6
       ],
       "DISCHARGE": [
         6,
@@ -68442,10 +68735,10 @@
         5
       ],
       "MUD_BOMB": [
+        8,
         7,
-        6,
         7,
-        6
+        7
       ],
       "MYSTICAL_FIRE": [
         7,
@@ -68526,10 +68819,10 @@
         10
       ],
       "ROCK_SLIDE": [
-        7,
         6,
-        7,
-        6
+        6,
+        6,
+        5
       ],
       "ROCK_TOMB": [
         8,
@@ -68768,10 +69061,10 @@
         19
       ],
       "DIG": [
-        17,
-        17,
-        16,
-        17
+        15,
+        15,
+        15,
+        15
       ],
       "DISARMING_VOICE": [
         15,
@@ -69134,10 +69427,10 @@
         14
       ],
       "ROCK_SLIDE": [
-        15,
-        15,
-        15,
-        15
+        14,
+        13,
+        13,
+        14
       ],
       "ROCK_TOMB": [
         17,
@@ -69270,6 +69563,12 @@
         17,
         16,
         17
+      ],
+      "TRIPLE_AXEL": [
+        14,
+        13,
+        13,
+        14
       ],
       "TWISTER": [
         14,
@@ -69418,10 +69717,10 @@
         5
       ],
       "DIG": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "DRAGON_CLAW": [
         6,
@@ -69889,6 +70188,12 @@
         5,
         5
       ],
+      "CROSS_CHOP": [
+        4,
+        4,
+        4,
+        4
+      ],
       "CRUNCH": [
         5,
         5,
@@ -70046,10 +70351,10 @@
         4
       ],
       "MUD_BOMB": [
+        6,
+        6,
         5,
-        5,
-        5,
-        5
+        6
       ],
       "MUDDY_WATER": [
         4,
@@ -70087,6 +70392,12 @@
         6,
         7
       ],
+      "POWER_GEM": [
+        6,
+        6,
+        5,
+        6
+      ],
       "POWER_WHIP": [
         6,
         6,
@@ -70119,9 +70430,9 @@
       ],
       "ROCK_SLIDE": [
         5,
+        4,
         5,
-        5,
-        5
+        4
       ],
       "SEED_BOMB": [
         5,
@@ -70354,10 +70665,10 @@
         8
       ],
       "ROCK_SLIDE": [
-        6,
-        6,
         5,
-        6
+        5,
+        5,
+        5
       ],
       "SEED_BOMB": [
         5,
@@ -70420,6 +70731,12 @@
         3,
         3,
         3
+      ],
+      "AQUA_TAIL": [
+        3,
+        2,
+        2,
+        2
       ],
       "AURA_SPHERE": [
         3,
@@ -70493,6 +70810,12 @@
         4,
         3
       ],
+      "DIG": [
+        3,
+        3,
+        3,
+        3
+      ],
       "DISCHARGE": [
         3,
         2,
@@ -70513,6 +70836,12 @@
       ],
       "DYNAMIC_PUNCH": [
         3,
+        3,
+        3,
+        3
+      ],
+      "EARTH_POWER": [
+        4,
         3,
         3,
         3
@@ -70667,6 +70996,12 @@
         4,
         3
       ],
+      "PSYCHIC_FANGS": [
+        3,
+        2,
+        2,
+        2
+      ],
       "PSYSHOCK": [
         3,
         2,
@@ -70687,9 +71022,9 @@
       ],
       "ROCK_SLIDE": [
         3,
+        2,
         3,
-        3,
-        3
+        2
       ],
       "ROCK_TOMB": [
         4,
@@ -70922,10 +71257,10 @@
         15
       ],
       "DIG": [
-        17,
-        17,
-        16,
-        17
+        15,
+        15,
+        15,
+        15
       ],
       "DISARMING_VOICE": [
         15,
@@ -71102,10 +71437,10 @@
         17
       ],
       "MUD_BOMB": [
-        15,
-        15,
-        15,
-        15
+        17,
+        17,
+        16,
+        17
       ],
       "MUDDY_WATER": [
         12,
@@ -71204,10 +71539,10 @@
         14
       ],
       "ROCK_SLIDE": [
-        15,
-        15,
-        15,
-        15
+        14,
+        13,
+        13,
+        14
       ],
       "ROCK_TOMB": [
         17,
@@ -71294,10 +71629,10 @@
         12
       ],
       "SYNCHRONOISE": [
-        17,
-        17,
-        16,
-        17
+        12,
+        12,
+        11,
+        12
       ],
       "THUNDER": [
         20,
@@ -71316,6 +71651,12 @@
         18,
         18,
         19
+      ],
+      "TRIPLE_AXEL": [
+        14,
+        13,
+        13,
+        14
       ],
       "TWISTER": [
         14,
@@ -71742,9 +72083,9 @@
         4
       ],
       "ROCK_SLIDE": [
-        5,
         4,
-        5,
+        4,
+        4,
         4
       ],
       "SACRED_SWORD": [
@@ -71893,6 +72234,12 @@
         6,
         6
       ],
+      "BLAZE_KICK": [
+        5,
+        4,
+        5,
+        4
+      ],
       "BLIZZARD": [
         10,
         9,
@@ -71930,9 +72277,9 @@
         6
       ],
       "DIG": [
-        7,
         6,
         6,
+        5,
         6
       ],
       "DRAGON_CLAW": [
@@ -72096,6 +72443,12 @@
         6,
         6,
         6
+      ],
+      "TRIPLE_AXEL": [
+        5,
+        5,
+        5,
+        5
       ],
       "TWISTER": [
         5,
@@ -72648,9 +73001,9 @@
         12
       ],
       "ROCK_SLIDE": [
-        8,
         7,
-        8,
+        7,
+        6,
         7
       ],
       "ROCK_TOMB": [
@@ -72762,9 +73115,9 @@
         7
       ],
       "TRIPLE_AXEL": [
-        8,
         7,
-        8,
+        7,
+        6,
         7
       ],
       "WATER_PULSE": [

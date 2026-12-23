@@ -13194,6 +13194,42 @@
       }
     },
     {
+      "name": "Froslass (Mega)",
+      "types": [
+        "ice",
+        "ghost"
+      ],
+      "fastMoveIds": [
+        "HEX",
+        "POWDER_SNOW"
+      ],
+      "chargedMoveIds": [
+        "TRIPLE_AXEL",
+        "AVALANCHE",
+        "CRUNCH",
+        "SHADOW_BALL",
+        "RETURN"
+      ],
+      "cmp": {
+        "little": {
+          "rankOne": 87.074965238571,
+          "max": 89.36875535004572
+        },
+        "great": {
+          "rankOne": 149.04961478458966,
+          "max": 157.2877597808838
+        },
+        "ultra": {
+          "rankOne": 191.09236715344267,
+          "max": 203.05193614959717
+        },
+        "master": {
+          "rankOne": 256.97120571136475,
+          "max": 256.97120571136475
+        }
+      }
+    },
+    {
       "name": "Frosmoth",
       "types": [
         "ice",
@@ -33953,15 +33989,30 @@
         "bug"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -33988,15 +34039,30 @@
         "dark"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34023,15 +34089,30 @@
         "dragon"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34058,15 +34139,30 @@
         "electric"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34093,15 +34189,30 @@
         "fairy"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34128,15 +34239,30 @@
         "fighting"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34163,15 +34289,30 @@
         "fire"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34198,15 +34339,30 @@
         "flying"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34233,15 +34389,30 @@
         "ghost"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34268,15 +34439,30 @@
         "grass"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34303,15 +34489,30 @@
         "ground"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34338,15 +34539,30 @@
         "ice"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34373,15 +34589,30 @@
         "normal"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34408,15 +34639,30 @@
         "poison"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34443,15 +34689,30 @@
         "psychic"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34478,15 +34739,30 @@
         "rock"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34513,15 +34789,30 @@
         "steel"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -34548,15 +34839,30 @@
         "water"
       ],
       "fastMoveIds": [
+        "AIR_SLASH",
         "BITE",
-        "TACKLE",
-        "TAKE_DOWN"
+        "ICE_FANG",
+        "SNARL",
+        "TAKE_DOWN",
+        "THUNDER_FANG"
       ],
+      "fastMovesTruncated": true,
       "chargedMoveIds": [
+        "PSYCHIC_FANGS",
+        "MULTI_ATTACK",
+        "POISON_FANG",
+        "ROCK_SLIDE",
         "X_SCISSOR",
         "AERIAL_ACE",
+        "CRUNCH",
+        "SURF",
+        "DRAGON_CLAW",
         "IRON_HEAD",
-        "TRI_ATTACK"
+        "SHADOW_BALL",
+        "TRI_ATTACK",
+        "FLAMETHROWER",
+        "ICE_BEAM",
+        "THUNDERBOLT"
       ],
       "cmp": {
         "little": {
@@ -44146,6 +44452,14 @@
       "power": 55,
       "turns": 1
     },
+    "ARMOR_CANNON": {
+      "name": "Armor Cannon",
+      "type": "fire",
+      "energy": 40,
+      "energyGain": 0,
+      "power": 90,
+      "turns": 1
+    },
     "ASTONISH": {
       "name": "Astonish",
       "type": "ghost",
@@ -44224,6 +44538,14 @@
       "energy": 0,
       "energyGain": 4,
       "power": 2,
+      "turns": 1
+    },
+    "BITTER_BLADE": {
+      "name": "Bitter Blade",
+      "type": "fire",
+      "energy": 40,
+      "energyGain": 0,
+      "power": 60,
       "turns": 1
     },
     "BLAST_BURN": {
@@ -44560,6 +44882,14 @@
       "energy": 40,
       "energyGain": 0,
       "power": 55,
+      "turns": 1
+    },
+    "DISCHARGE_PLUS": {
+      "name": "Discharge+",
+      "type": "electric",
+      "energy": 35,
+      "energyGain": 0,
+      "power": 50,
       "turns": 1
     },
     "DIVE": {
@@ -45218,6 +45548,14 @@
       "power": 90,
       "turns": 1
     },
+    "ICE_BEAM_PLUS": {
+      "name": "Ice Beam+",
+      "type": "ice",
+      "energy": 50,
+      "energyGain": 0,
+      "power": 80,
+      "turns": 1
+    },
     "ICE_BURN": {
       "name": "Ice Burn",
       "type": "ice",
@@ -45577,6 +45915,14 @@
       "energyGain": 0,
       "power": 35,
       "turns": 2
+    },
+    "MULTI_ATTACK": {
+      "name": "Multi-Attack",
+      "type": "normal",
+      "energy": 40,
+      "energyGain": 0,
+      "power": 75,
+      "turns": 1
     },
     "MYSTICAL_FIRE": {
       "name": "Mystical Fire",
@@ -47261,6 +47607,12 @@
         4,
         4
       ],
+      "CRUNCH": [
+        5,
+        5,
+        5,
+        5
+      ],
       "DARK_PULSE": [
         5,
         5,
@@ -47423,6 +47775,12 @@
         5,
         6
       ],
+      "MULTI_ATTACK": [
+        5,
+        4,
+        5,
+        4
+      ],
       "NIGHT_SLASH": [
         4,
         4,
@@ -47555,6 +47913,12 @@
         6,
         6
       ],
+      "SURF": [
+        5,
+        5,
+        5,
+        5
+      ],
       "THUNDER": [
         7,
         7,
@@ -47572,6 +47936,12 @@
         5,
         5,
         5
+      ],
+      "TRI_ATTACK": [
+        6,
+        6,
+        5,
+        6
       ],
       "TWISTER": [
         5,
@@ -48446,6 +48816,12 @@
         11,
         11,
         11
+      ],
+      "MULTI_ATTACK": [
+        10,
+        10,
+        10,
+        10
       ],
       "NIGHT_SLASH": [
         9,
@@ -56551,6 +56927,12 @@
       ]
     },
     "ICE_FANG": {
+      "AERIAL_ACE": [
+        8,
+        7,
+        8,
+        7
+      ],
       "ANCIENT_POWER": [
         8,
         7,
@@ -56647,6 +57029,12 @@
         6,
         6
       ],
+      "FLAMETHROWER": [
+        10,
+        9,
+        9,
+        9
+      ],
       "FOCUS_BLAST": [
         13,
         12,
@@ -56725,6 +57113,12 @@
         8,
         9
       ],
+      "MULTI_ATTACK": [
+        7,
+        7,
+        6,
+        7
+      ],
       "OUTRAGE": [
         10,
         10,
@@ -56767,6 +57161,12 @@
         11,
         12
       ],
+      "ROCK_SLIDE": [
+        7,
+        7,
+        6,
+        7
+      ],
       "SCALD": [
         9,
         8,
@@ -56774,6 +57174,12 @@
         9
       ],
       "SCORCHING_SANDS": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "SHADOW_BALL": [
         9,
         8,
         8,
@@ -56797,6 +57203,24 @@
         6,
         7
       ],
+      "SURF": [
+        8,
+        7,
+        8,
+        7
+      ],
+      "THUNDERBOLT": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "TRI_ATTACK": [
+        9,
+        8,
+        8,
+        9
+      ],
       "VICE_GRIP": [
         7,
         7,
@@ -56819,6 +57243,12 @@
         8,
         7,
         8,
+        7
+      ],
+      "X_SCISSOR": [
+        7,
+        7,
+        6,
         7
       ]
     },
@@ -67355,6 +67785,12 @@
         4,
         4
       ],
+      "MULTI_ATTACK": [
+        4,
+        3,
+        3,
+        3
+      ],
       "NIGHT_SHADE": [
         4,
         3,
@@ -67540,6 +67976,12 @@
         3,
         4,
         3
+      ],
+      "TRI_ATTACK": [
+        4,
+        4,
+        4,
+        4
       ],
       "TRIPLE_AXEL": [
         4,
@@ -69630,12 +70072,6 @@
         15,
         15
       ],
-      "X_SCISSOR": [
-        14,
-        13,
-        13,
-        14
-      ],
       "ZAP_CANNON": [
         27,
         27,
@@ -69836,6 +70272,12 @@
         4,
         4
       ],
+      "MULTI_ATTACK": [
+        5,
+        4,
+        5,
+        4
+      ],
       "OUTRAGE": [
         7,
         7,
@@ -69860,6 +70302,12 @@
         6,
         7
       ],
+      "POISON_FANG": [
+        5,
+        4,
+        5,
+        4
+      ],
       "POWER_GEM": [
         6,
         6,
@@ -69872,6 +70320,12 @@
         6,
         6
       ],
+      "PSYCHIC_FANGS": [
+        4,
+        4,
+        4,
+        4
+      ],
       "PSYSHOCK": [
         5,
         4,
@@ -69883,6 +70337,12 @@
         8,
         8,
         8
+      ],
+      "ROCK_SLIDE": [
+        5,
+        4,
+        5,
+        4
       ],
       "ROCK_TOMB": [
         6,
@@ -69988,6 +70448,12 @@
       ]
     },
     "THUNDER_FANG": {
+      "AERIAL_ACE": [
+        8,
+        7,
+        8,
+        7
+      ],
       "BODY_SLAM": [
         7,
         7,
@@ -70011,6 +70477,12 @@
         7,
         8,
         7
+      ],
+      "DRAGON_CLAW": [
+        9,
+        8,
+        8,
+        9
       ],
       "EARTH_POWER": [
         9,
@@ -70048,6 +70520,24 @@
         8,
         9
       ],
+      "ICE_BEAM": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "IRON_HEAD": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "MULTI_ATTACK": [
+        7,
+        7,
+        6,
+        7
+      ],
       "OVERHEAT": [
         10,
         9,
@@ -70078,7 +70568,19 @@
         11,
         12
       ],
+      "ROCK_SLIDE": [
+        7,
+        7,
+        6,
+        7
+      ],
       "SCORCHING_SANDS": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "SHADOW_BALL": [
         9,
         8,
         8,
@@ -70090,11 +70592,29 @@
         9,
         9
       ],
+      "SURF": [
+        8,
+        7,
+        8,
+        7
+      ],
       "THUNDER": [
         10,
         10,
         10,
         10
+      ],
+      "THUNDERBOLT": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "TRI_ATTACK": [
+        9,
+        8,
+        8,
+        9
       ],
       "WEATHER_BALL_ROCK": [
         6,
@@ -70106,6 +70626,12 @@
         8,
         7,
         8,
+        7
+      ],
+      "X_SCISSOR": [
+        7,
+        7,
+        6,
         7
       ]
     },

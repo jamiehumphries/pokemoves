@@ -1,0 +1,2258 @@
+diff --git a/docs/data.json b/docs/data.json
+index 976ae13..6c2a30a 100644
+--- a/docs/data.json
++++ b/docs/data.json
+@@ -13176,40 +13176,76 @@
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 70.31409696744976,
+           "max": 75.659613111174
+         },
+         "great": {
+           "rankOne": 120.87719911336897,
+           "max": 131.48046219348905
+         },
+         "ultra": {
+           "rankOne": 157.22580349445343,
+           "max": 157.22580349445343
+         },
+         "master": {
+           "rankOne": 157.22580349445343,
+           "max": 157.22580349445343
+         }
+       }
+     },
++    {
++      "name": "Froslass (Mega)",
++      "types": [
++        "ice",
++        "ghost"
++      ],
++      "fastMoveIds": [
++        "HEX",
++        "POWDER_SNOW"
++      ],
++      "chargedMoveIds": [
++        "TRIPLE_AXEL",
++        "AVALANCHE",
++        "CRUNCH",
++        "SHADOW_BALL",
++        "RETURN"
++      ],
++      "cmp": {
++        "little": {
++          "rankOne": 87.074965238571,
++          "max": 89.36875535004572
++        },
++        "great": {
++          "rankOne": 149.04961478458966,
++          "max": 157.2877597808838
++        },
++        "ultra": {
++          "rankOne": 191.09236715344267,
++          "max": 203.05193614959717
++        },
++        "master": {
++          "rankOne": 256.97120571136475,
++          "max": 256.97120571136475
++        }
++      }
++    },
+     {
+       "name": "Frosmoth",
+       "types": [
+         "ice",
+         "bug"
+       ],
+       "fastMoveIds": [
+         "BUG_BITE",
+         "POWDER_SNOW"
+       ],
+       "chargedMoveIds": [
+         "ICY_WIND",
+         "ICE_BEAM",
+         "BUG_BUZZ",
+         "HURRICANE"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 80.31891554594031,
+           "max": 85.55710569024076
+@@ -33936,644 +33972,914 @@
+         "great": {
+           "rankOne": 99.74540221691132,
+           "max": 99.74540221691132
+         },
+         "ultra": {
+           "rankOne": 99.74540221691132,
+           "max": 99.74540221691132
+         },
+         "master": {
+           "rankOne": 99.74540221691132,
+           "max": 99.74540221691132
+         }
+       }
+     },
+     {
+       "name": "Silvally (Bug)",
+       "types": [
+         "bug"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Dark)",
+       "types": [
+         "dark"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Dragon)",
+       "types": [
+         "dragon"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Electric)",
+       "types": [
+         "electric"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Fairy)",
+       "types": [
+         "fairy"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Fighting)",
+       "types": [
+         "fighting"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Fire)",
+       "types": [
+         "fire"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Flying)",
+       "types": [
+         "flying"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Ghost)",
+       "types": [
+         "ghost"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Grass)",
+       "types": [
+         "grass"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Ground)",
+       "types": [
+         "ground"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Ice)",
+       "types": [
+         "ice"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Normal)",
+       "types": [
+         "normal"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Poison)",
+       "types": [
+         "poison"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Psychic)",
+       "types": [
+         "psychic"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Rock)",
+       "types": [
+         "rock"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Steel)",
+       "types": [
+         "steel"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+     {
+       "name": "Silvally (Water)",
+       "types": [
+         "water"
+       ],
+       "fastMoveIds": [
++        "AIR_SLASH",
+         "BITE",
+-        "TACKLE",
+-        "TAKE_DOWN"
++        "ICE_FANG",
++        "SNARL",
++        "TAKE_DOWN",
++        "THUNDER_FANG"
+       ],
++      "fastMovesTruncated": true,
+       "chargedMoveIds": [
++        "PSYCHIC_FANGS",
++        "MULTI_ATTACK",
++        "POISON_FANG",
++        "ROCK_SLIDE",
+         "X_SCISSOR",
+         "AERIAL_ACE",
++        "CRUNCH",
++        "SURF",
++        "DRAGON_CLAW",
+         "IRON_HEAD",
+-        "TRI_ATTACK"
++        "SHADOW_BALL",
++        "TRI_ATTACK",
++        "FLAMETHROWER",
++        "ICE_BEAM",
++        "THUNDERBOLT"
+       ],
+       "cmp": {
+         "little": {
+           "rankOne": 67.42445149131048,
+           "max": 71.4497918788514
+         },
+         "great": {
+           "rankOne": 116.4557814598082,
+           "max": 124.02540725469572
+         },
+         "ultra": {
+           "rankOne": 149.6257306337356,
+           "max": 160.3312994301399
+         },
+         "master": {
+           "rankOne": 180.0489040017128,
+           "max": 180.0489040017128
+         }
+       }
+     },
+@@ -44129,40 +44435,48 @@
+       "energyGain": 0,
+       "power": 70,
+       "turns": 1
+     },
+     "AQUA_STEP": {
+       "name": "Aqua Step",
+       "type": "water",
+       "energy": 40,
+       "energyGain": 0,
+       "power": 55,
+       "turns": 1
+     },
+     "AQUA_TAIL": {
+       "name": "Aqua Tail",
+       "type": "water",
+       "energy": 35,
+       "energyGain": 0,
+       "power": 55,
+       "turns": 1
+     },
++    "ARMOR_CANNON": {
++      "name": "Armor Cannon",
++      "type": "fire",
++      "energy": 40,
++      "energyGain": 0,
++      "power": 90,
++      "turns": 1
++    },
+     "ASTONISH": {
+       "name": "Astonish",
+       "type": "ghost",
+       "energy": 0,
+       "energyGain": 10,
+       "power": 12,
+       "turns": 3
+     },
+     "AURA_SPHERE": {
+       "name": "Aura Sphere",
+       "type": "fighting",
+       "energy": 40,
+       "energyGain": 0,
+       "power": 80,
+       "turns": 1
+     },
+     "AURA_WHEEL_DARK": {
+       "name": "Aura Wheel",
+       "type": "dark",
+       "energy": 45,
+@@ -44209,40 +44523,48 @@
+       "energyGain": 0,
+       "power": 80,
+       "turns": 1
+     },
+     "BEHEMOTH_BLADE": {
+       "name": "Behemoth Blade",
+       "type": "steel",
+       "energy": 55,
+       "energyGain": 0,
+       "power": 100,
+       "turns": 1
+     },
+     "BITE": {
+       "name": "Bite",
+       "type": "dark",
+       "energy": 0,
+       "energyGain": 4,
+       "power": 2,
+       "turns": 1
+     },
++    "BITTER_BLADE": {
++      "name": "Bitter Blade",
++      "type": "fire",
++      "energy": 40,
++      "energyGain": 0,
++      "power": 60,
++      "turns": 1
++    },
+     "BLAST_BURN": {
+       "name": "Blast Burn",
+       "type": "fire",
+       "energy": 50,
+       "energyGain": 0,
+       "power": 110,
+       "turns": 1
+     },
+     "BLAZE_KICK": {
+       "name": "Blaze Kick",
+       "type": "fire",
+       "energy": 35,
+       "energyGain": 0,
+       "power": 60,
+       "turns": 1
+     },
+     "BLEAKWIND_STORM": {
+       "name": "Bleakwind Storm",
+       "type": "flying",
+       "energy": 45,
+@@ -44545,40 +44867,48 @@
+       "energyGain": 0,
+       "power": 70,
+       "turns": 1
+     },
+     "DISARMING_VOICE": {
+       "name": "Disarming Voice",
+       "type": "fairy",
+       "energy": 45,
+       "energyGain": 0,
+       "power": 70,
+       "turns": 1
+     },
+     "DISCHARGE": {
+       "name": "Discharge",
+       "type": "electric",
+       "energy": 40,
+       "energyGain": 0,
+       "power": 55,
+       "turns": 1
+     },
++    "DISCHARGE_PLUS": {
++      "name": "Discharge+",
++      "type": "electric",
++      "energy": 35,
++      "energyGain": 0,
++      "power": 50,
++      "turns": 1
++    },
+     "DIVE": {
+       "name": "Dive",
+       "type": "water",
+       "energy": 40,
+       "energyGain": 0,
+       "power": 50,
+       "turns": 1
+     },
+     "DOOM_DESIRE": {
+       "name": "Doom Desire",
+       "type": "steel",
+       "energy": 40,
+       "energyGain": 0,
+       "power": 80,
+       "turns": 1
+     },
+     "DOUBLE_IRON_BASH": {
+       "name": "Double Iron Bash",
+       "type": "steel",
+       "energy": 35,
+@@ -45201,40 +45531,48 @@
+       "energyGain": 0,
+       "power": 150,
+       "turns": 1
+     },
+     "HYPER_FANG": {
+       "name": "Hyper Fang",
+       "type": "normal",
+       "energy": 50,
+       "energyGain": 0,
+       "power": 80,
+       "turns": 1
+     },
+     "ICE_BEAM": {
+       "name": "Ice Beam",
+       "type": "ice",
+       "energy": 55,
+       "energyGain": 0,
+       "power": 90,
+       "turns": 1
+     },
++    "ICE_BEAM_PLUS": {
++      "name": "Ice Beam+",
++      "type": "ice",
++      "energy": 50,
++      "energyGain": 0,
++      "power": 80,
++      "turns": 1
++    },
+     "ICE_BURN": {
+       "name": "Ice Burn",
+       "type": "ice",
+       "energy": 60,
+       "energyGain": 0,
+       "power": 120,
+       "turns": 1
+     },
+     "ICE_FANG": {
+       "name": "Ice Fang",
+       "type": "ice",
+       "energy": 0,
+       "energyGain": 6,
+       "power": 8,
+       "turns": 2
+     },
+     "ICE_PUNCH": {
+       "name": "Ice Punch",
+       "type": "ice",
+       "energy": 40,
+@@ -45561,40 +45899,48 @@
+       "energyGain": 9,
+       "power": 3,
+       "turns": 2
+     },
+     "MUD_SLAP": {
+       "name": "Mud Slap",
+       "type": "ground",
+       "energy": 0,
+       "energyGain": 10,
+       "power": 11,
+       "turns": 3
+     },
+     "MUDDY_WATER": {
+       "name": "Muddy Water",
+       "type": "water",
+       "energy": 35,
+       "energyGain": 0,
+       "power": 35,
+       "turns": 2
+     },
++    "MULTI_ATTACK": {
++      "name": "Multi-Attack",
++      "type": "normal",
++      "energy": 40,
++      "energyGain": 0,
++      "power": 75,
++      "turns": 1
++    },
+     "MYSTICAL_FIRE": {
+       "name": "Mystical Fire",
+       "type": "fire",
+       "energy": 45,
+       "energyGain": 0,
+       "power": 60,
+       "turns": 1
+     },
+     "MYSTICAL_FIRE_PLUS": {
+       "name": "Mystical Fire+",
+       "type": "fire",
+       "energy": 40,
+       "energyGain": 0,
+       "power": 50,
+       "turns": 1
+     },
+     "NATURES_MADNESS": {
+       "name": "Nature’s Madness",
+       "type": "fairy",
+       "energy": 50,
+@@ -47244,40 +47590,46 @@
+         7
+       ],
+       "BULLDOZE": [
+         7,
+         6,
+         6,
+         6
+       ],
+       "CLOSE_COMBAT": [
+         5,
+         5,
+         5,
+         5
+       ],
+       "CROSS_POISON": [
+         4,
+         4,
+         4,
+         4
+       ],
++      "CRUNCH": [
++        5,
++        5,
++        5,
++        5
++      ],
+       "DARK_PULSE": [
+         5,
+         5,
+         5,
+         5
+       ],
+       "DAZZLING_GLEAM": [
+         7,
+         6,
+         6,
+         6
+       ],
+       "DRACO_METEOR": [
+         8,
+         7,
+         7,
+         7
+       ],
+       "DRAGON_ASCENT": [
+         5,
+@@ -47406,40 +47758,46 @@
+         6
+       ],
+       "LEAF_BLADE": [
+         4,
+         4,
+         4,
+         4
+       ],
+       "LUNGE": [
+         5,
+         5,
+         5,
+         5
+       ],
+       "MOONBLAST": [
+         6,
+         6,
+         5,
+         6
+       ],
++      "MULTI_ATTACK": [
++        5,
++        4,
++        5,
++        4
++      ],
+       "NIGHT_SLASH": [
+         4,
+         4,
+         4,
+         4
+       ],
+       "OMINOUS_WIND": [
+         5,
+         5,
+         5,
+         5
+       ],
+       "OUTRAGE": [
+         7,
+         7,
+         6,
+         7
+       ],
+       "OVERHEAT": [
+         7,
+@@ -47538,58 +47896,70 @@
+         6
+       ],
+       "SLUDGE_BOMB": [
+         6,
+         6,
+         5,
+         6
+       ],
+       "STOMP": [
+         5,
+         4,
+         5,
+         4
+       ],
+       "STONE_EDGE": [
+         7,
+         6,
+         6,
+         6
+       ],
++      "SURF": [
++        5,
++        5,
++        5,
++        5
++      ],
+       "THUNDER": [
+         7,
+         7,
+         6,
+         7
+       ],
+       "THUNDERBOLT": [
+         7,
+         6,
+         6,
+         6
+       ],
+       "TRAILBLAZE": [
+         5,
+         5,
+         5,
+         5
+       ],
++      "TRI_ATTACK": [
++        6,
++        6,
++        5,
++        6
++      ],
+       "TWISTER": [
+         5,
+         4,
+         5,
+         4
+       ],
+       "X_SCISSOR": [
+         5,
+         4,
+         5,
+         4
+       ]
+     },
+     "ASTONISH": {
+       "AERIAL_ACE": [
+         5,
+         4,
+         5,
+         4
+       ],
+@@ -48430,40 +48800,46 @@
+         10
+       ],
+       "ICY_WIND": [
+         12,
+         11,
+         11,
+         11
+       ],
+       "IRON_HEAD": [
+         13,
+         12,
+         13,
+         12
+       ],
+       "MIRROR_COAT": [
+         12,
+         11,
+         11,
+         11
+       ],
++      "MULTI_ATTACK": [
++        10,
++        10,
++        10,
++        10
++      ],
+       "NIGHT_SLASH": [
+         9,
+         9,
+         9,
+         8
+       ],
+       "OMINOUS_WIND": [
+         12,
+         11,
+         11,
+         11
+       ],
+       "OUTRAGE": [
+         15,
+         15,
+         15,
+         15
+       ],
+       "PLAY_ROUGH": [
+         15,
+@@ -56534,40 +56910,46 @@
+       "WATER_PULSE": [
+         7,
+         6,
+         6,
+         6
+       ],
+       "WILD_CHARGE": [
+         6,
+         6,
+         5,
+         6
+       ],
+       "ZAP_CANNON": [
+         10,
+         10,
+         10,
+         10
+       ]
+     },
+     "ICE_FANG": {
++      "AERIAL_ACE": [
++        8,
++        7,
++        8,
++        7
++      ],
+       "ANCIENT_POWER": [
+         8,
+         7,
+         8,
+         7
+       ],
+       "AQUA_TAIL": [
+         6,
+         6,
+         6,
+         6
+       ],
+       "AVALANCHE": [
+         8,
+         7,
+         8,
+         7
+       ],
+       "BEHEMOTH_BASH": [
+         8,
+@@ -56630,40 +57012,46 @@
+         7
+       ],
+       "EARTH_POWER": [
+         9,
+         8,
+         8,
+         9
+       ],
+       "EARTHQUAKE": [
+         11,
+         11,
+         11,
+         11
+       ],
+       "FELL_STINGER": [
+         6,
+         6,
+         6,
+         6
+       ],
++      "FLAMETHROWER": [
++        10,
++        9,
++        9,
++        9
++      ],
+       "FOCUS_BLAST": [
+         13,
+         12,
+         13,
+         12
+       ],
+       "FUSION_FLARE": [
+         8,
+         7,
+         8,
+         7
+       ],
+       "GIGA_IMPACT": [
+         14,
+         13,
+         13,
+         14
+       ],
+       "GLAIVE_RUSH": [
+         7,
+@@ -56708,40 +57096,46 @@
+         7
+       ],
+       "IRON_HEAD": [
+         9,
+         8,
+         8,
+         9
+       ],
+       "MIRROR_COAT": [
+         8,
+         7,
+         8,
+         7
+       ],
+       "MOONBLAST": [
+         9,
+         8,
+         8,
+         9
+       ],
++      "MULTI_ATTACK": [
++        7,
++        7,
++        6,
++        7
++      ],
+       "OUTRAGE": [
+         10,
+         10,
+         10,
+         10
+       ],
+       "OVERHEAT": [
+         10,
+         9,
+         9,
+         9
+       ],
+       "PLAY_ROUGH": [
+         10,
+         10,
+         10,
+         10
+       ],
+       "POISON_FANG": [
+         7,
+@@ -56750,93 +57144,129 @@
+         7
+       ],
+       "POWER_UP_PUNCH": [
+         6,
+         6,
+         6,
+         6
+       ],
+       "PSYCHIC_FANGS": [
+         6,
+         6,
+         6,
+         6
+       ],
+       "RETURN": [
+         12,
+         12,
+         11,
+         12
+       ],
++      "ROCK_SLIDE": [
++        7,
++        7,
++        6,
++        7
++      ],
+       "SCALD": [
+         9,
+         8,
+         8,
+         9
+       ],
+       "SCORCHING_SANDS": [
+         9,
+         8,
+         8,
+         9
+       ],
++      "SHADOW_BALL": [
++        9,
++        8,
++        8,
++        9
++      ],
+       "SLUDGE_BOMB": [
+         9,
+         8,
+         8,
+         9
+       ],
+       "STONE_EDGE": [
+         10,
+         9,
+         9,
+         9
+       ],
+       "SUPER_POWER": [
+         7,
+         7,
+         6,
+         7
+       ],
++      "SURF": [
++        8,
++        7,
++        8,
++        7
++      ],
++      "THUNDERBOLT": [
++        10,
++        9,
++        9,
++        9
++      ],
++      "TRI_ATTACK": [
++        9,
++        8,
++        8,
++        9
++      ],
+       "VICE_GRIP": [
+         7,
+         7,
+         6,
+         7
+       ],
+       "WATER_PULSE": [
+         9,
+         8,
+         8,
+         9
+       ],
+       "WEATHER_BALL_ROCK": [
+         6,
+         6,
+         6,
+         6
+       ],
+       "WILD_CHARGE": [
+         8,
+         7,
+         8,
+         7
++      ],
++      "X_SCISSOR": [
++        7,
++        7,
++        6,
++        7
+       ]
+     },
+     "ICE_SHARD": {
+       "ANCIENT_POWER": [
+         5,
+         4,
+         5,
+         4
+       ],
+       "AQUA_JET": [
+         4,
+         4,
+         4,
+         4
+       ],
+       "AQUA_TAIL": [
+         4,
+         3,
+         4,
+         3
+@@ -67338,40 +67768,46 @@
+         3
+       ],
+       "LOW_SWEEP": [
+         4,
+         3,
+         3,
+         3
+       ],
+       "MEGAHORN": [
+         5,
+         4,
+         4,
+         4
+       ],
+       "MOONBLAST": [
+         4,
+         4,
+         4,
+         4
+       ],
++      "MULTI_ATTACK": [
++        4,
++        3,
++        3,
++        3
++      ],
+       "NIGHT_SHADE": [
+         4,
+         3,
+         4,
+         3
+       ],
+       "NIGHT_SLASH": [
+         3,
+         3,
+         3,
+         2
+       ],
+       "OBLIVION_WING": [
+         4,
+         4,
+         4,
+         4
+       ],
+       "OUTRAGE": [
+         5,
+@@ -67524,40 +67960,46 @@
+         5
+       ],
+       "THUNDER_PUNCH": [
+         4,
+         3,
+         3,
+         3
+       ],
+       "THUNDERBOLT": [
+         5,
+         4,
+         4,
+         4
+       ],
+       "TRAILBLAZE": [
+         4,
+         3,
+         4,
+         3
+       ],
++      "TRI_ATTACK": [
++        4,
++        4,
++        4,
++        4
++      ],
+       "TRIPLE_AXEL": [
+         4,
+         3,
+         3,
+         3
+       ],
+       "UPPER_HAND": [
+         4,
+         3,
+         3,
+         3
+       ],
+       "VICE_GRIP": [
+         4,
+         3,
+         3,
+         3
+       ],
+       "WATER_PULSE": [
+         4,
+@@ -69613,46 +70055,40 @@
+         12
+       ],
+       "WEATHER_BALL_WATER": [
+         12,
+         12,
+         11,
+         12
+       ],
+       "WILD_CHARGE": [
+         15,
+         15,
+         15,
+         15
+       ],
+       "WRAP": [
+         15,
+         15,
+         15,
+         15
+       ],
+-      "X_SCISSOR": [
+-        14,
+-        13,
+-        13,
+-        14
+-      ],
+       "ZAP_CANNON": [
+         27,
+         27,
+         26,
+         27
+       ]
+     },
+     "TAKE_DOWN": {
+       "ACID_SPRAY": [
+         5,
+         5,
+         5,
+         5
+       ],
+       "ACROBATICS": [
+         7,
+         6,
+         6,
+         6
+       ],
+@@ -69819,88 +70255,112 @@
+         5
+       ],
+       "IRON_HEAD": [
+         6,
+         6,
+         5,
+         6
+       ],
+       "MEGAHORN": [
+         7,
+         6,
+         6,
+         6
+       ],
+       "MUDDY_WATER": [
+         4,
+         4,
+         4,
+         4
+       ],
++      "MULTI_ATTACK": [
++        5,
++        4,
++        5,
++        4
++      ],
+       "OUTRAGE": [
+         7,
+         7,
+         6,
+         7
+       ],
+       "OVERHEAT": [
+         7,
+         6,
+         6,
+         6
+       ],
+       "PAYBACK": [
+         7,
+         7,
+         6,
+         7
+       ],
+       "PLAY_ROUGH": [
+         7,
+         7,
+         6,
+         7
+       ],
++      "POISON_FANG": [
++        5,
++        4,
++        5,
++        4
++      ],
+       "POWER_GEM": [
+         6,
+         6,
+         5,
+         6
+       ],
+       "PSYCHIC": [
+         7,
+         6,
+         6,
+         6
+       ],
++      "PSYCHIC_FANGS": [
++        4,
++        4,
++        4,
++        4
++      ],
+       "PSYSHOCK": [
+         5,
+         4,
+         5,
+         4
+       ],
+       "RETURN": [
+         8,
+         8,
+         8,
+         8
+       ],
++      "ROCK_SLIDE": [
++        5,
++        4,
++        5,
++        4
++      ],
+       "ROCK_TOMB": [
+         6,
+         6,
+         5,
+         6
+       ],
+       "SCALD": [
+         6,
+         6,
+         5,
+         6
+       ],
+       "SEED_BOMB": [
+         5,
+         4,
+         5,
+         4
+       ],
+       "SHADOW_BALL": [
+         6,
+@@ -69971,159 +70431,225 @@
+       "TWISTER": [
+         5,
+         4,
+         5,
+         4
+       ],
+       "WILD_CHARGE": [
+         5,
+         5,
+         5,
+         5
+       ],
+       "X_SCISSOR": [
+         5,
+         4,
+         5,
+         4
+       ]
+     },
+     "THUNDER_FANG": {
++      "AERIAL_ACE": [
++        8,
++        7,
++        8,
++        7
++      ],
+       "BODY_SLAM": [
+         7,
+         7,
+         6,
+         7
+       ],
+       "BREAKING_SWIPE": [
+         9,
+         8,
+         8,
+         9
+       ],
+       "BULLDOZE": [
+         10,
+         9,
+         9,
+         9
+       ],
+       "CRUNCH": [
+         8,
+         7,
+         8,
+         7
+       ],
++      "DRAGON_CLAW": [
++        9,
++        8,
++        8,
++        9
++      ],
+       "EARTH_POWER": [
+         9,
+         8,
+         8,
+         9
+       ],
+       "EARTHQUAKE": [
+         11,
+         11,
+         11,
+         11
+       ],
+       "FIRE_BLAST": [
+         14,
+         13,
+         13,
+         14
+       ],
+       "FLAME_BURST": [
+         10,
+         9,
+         9,
+         9
+       ],
+       "FLAMETHROWER": [
+         10,
+         9,
+         9,
+         9
+       ],
+       "HEAVY_SLAM": [
+         9,
+         8,
+         8,
+         9
+       ],
++      "ICE_BEAM": [
++        10,
++        9,
++        9,
++        9
++      ],
++      "IRON_HEAD": [
++        9,
++        8,
++        8,
++        9
++      ],
++      "MULTI_ATTACK": [
++        7,
++        7,
++        6,
++        7
++      ],
+       "OVERHEAT": [
+         10,
+         9,
+         9,
+         9
+       ],
+       "PLAY_ROUGH": [
+         10,
+         10,
+         10,
+         10
+       ],
+       "POISON_FANG": [
+         7,
+         7,
+         6,
+         7
+       ],
+       "PSYCHIC_FANGS": [
+         6,
+         6,
+         6,
+         6
+       ],
+       "RETURN": [
+         12,
+         12,
+         11,
+         12
+       ],
++      "ROCK_SLIDE": [
++        7,
++        7,
++        6,
++        7
++      ],
+       "SCORCHING_SANDS": [
+         9,
+         8,
+         8,
+         9
+       ],
++      "SHADOW_BALL": [
++        9,
++        8,
++        8,
++        9
++      ],
+       "STONE_EDGE": [
+         10,
+         9,
+         9,
+         9
+       ],
++      "SURF": [
++        8,
++        7,
++        8,
++        7
++      ],
+       "THUNDER": [
+         10,
+         10,
+         10,
+         10
+       ],
++      "THUNDERBOLT": [
++        10,
++        9,
++        9,
++        9
++      ],
++      "TRI_ATTACK": [
++        9,
++        8,
++        8,
++        9
++      ],
+       "WEATHER_BALL_ROCK": [
+         6,
+         6,
+         6,
+         6
+       ],
+       "WILD_CHARGE": [
+         8,
+         7,
+         8,
+         7
++      ],
++      "X_SCISSOR": [
++        7,
++        7,
++        6,
++        7
+       ]
+     },
+     "THUNDER_SHOCK": {
+       "ACROBATICS": [
+         7,
+         6,
+         6,
+         6
+       ],
+       "AERIAL_ACE": [
+         5,
+         5,
+         5,
+         5
+       ],
+       "ANCIENT_POWER": [
+         5,
+         5,
+         5,
+         5
